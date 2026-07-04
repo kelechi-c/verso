@@ -18,4 +18,6 @@ dependencies = [
     "soundfile>=0.12",
     "librosa>=0.10",
     "torchaudio>=2.11",
+    "python-dotenv>=1.0",
+    "wandb>=0.16",
 ]
