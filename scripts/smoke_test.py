@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import click
-from make_tiny_ckpt import main as make_tiny_ckpt
+from scripts.make_tiny_ckpt import main as make_tiny_ckpt
 
 
 @click.command()
@@ -32,7 +32,7 @@ def main(ckpt_dir: Path, data_dir: Path, hidden_size: int, num_layers: int, devi
     # step 1: prepare chunk data if needed
     if not (data_dir / "chunks.parquet").exists():
         click.echo("--- step 1: preparing chunk data ---")
-        from data.prepare_chunks import main as prepare_chunks
+        from prepare_chunks import main as prepare_chunks
 
         prepare_chunks.callback(
             dataset="jamendolyrics/jam-alt",
@@ -42,6 +42,7 @@ def main(ckpt_dir: Path, data_dir: Path, hidden_size: int, num_layers: int, devi
             sample_rate=16000,
             chunk_seconds=10.0,
             overlap_seconds=1.0,
+            audio_column="audio",
             audio_format="safetensors",
         )
     else:
@@ -72,7 +73,7 @@ def main(ckpt_dir: Path, data_dir: Path, hidden_size: int, num_layers: int, devi
         output_dir=str(data_dir / "runs" / "smoke-overfit"),
         lr=1e-3,
         max_steps=5,
-        num_epochs=None,
+        num_epochs=1,
         batch_size=2,
         grad_accum=1,
         max_length=512,

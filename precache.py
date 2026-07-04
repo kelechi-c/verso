@@ -39,6 +39,11 @@ class ChunkDataset(Dataset):
         }
 
     def _load(self, path: Path) -> tuple[np.ndarray, int]:
+        if path.suffix == ".safetensors":
+            from safetensors.torch import load_file
+            import torch
+            arr = load_file(path)["audio"].numpy()
+            return arr, self.sample_rate
         import soundfile as sf
         wav, sr = sf.read(path, dtype="float32")
         if wav.ndim > 1:

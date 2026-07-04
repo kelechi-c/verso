@@ -7,9 +7,7 @@ from pathlib import Path
 import click
 import torch
 import torchaudio
-from transformers import AutoProcessor
-
-from qwen_asr.core.transformers_backend import Qwen3ASRForConditionalGeneration
+from transformers import AutoProcessor, Qwen3ASRForConditionalGeneration
 
 
 @click.command()

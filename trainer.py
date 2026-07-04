@@ -71,31 +71,39 @@ def train_collate_fn(batch: list[dict], processor, system_prompt: SystemPrompt, 
 
 
 class VersoTrainModel(nn.Module):
-    """wraps a peft-wrapped thinker for training with cached audio features."""
+    """wraps a peft-wrapped qwen3_asr model for training with cached audio features."""
 
-    def __init__(self, peft_model):
+    def __init__(self, base_model, peft_mm_model):
         super().__init__()
-        self.peft_model = peft_model
+        self.base_model = base_model
+        self.peft_mm_model = peft_mm_model
 
     @property
     def config(self):
-        return self.peft_model.config
+        return self.peft_mm_model.config
 
     @property
     def device(self):
-        return next(self.peft_model.parameters()).device
+        return next(self.peft_mm_model.parameters()).device
 
     def gradient_checkpointing_enable(self, **kwargs):
-        self.peft_model.gradient_checkpointing_enable(**kwargs)
+        self.peft_mm_model.gradient_checkpointing_enable(**kwargs)
 
     def gradient_checkpointing_disable(self):
-        self.peft_model.gradient_checkpointing_disable()
+        self.peft_mm_model.gradient_checkpointing_disable()
 
     def forward(self, input_ids=None, attention_mask=None, labels=None, cached_features=None, **kwargs):
         logits, loss = forward_with_cached(
-            self.peft_model, input_ids, attention_mask, labels, cached_features,
+            self.base_model, input_ids, attention_mask, labels, cached_features,
+            peft_mm_model=self.peft_mm_model,
         )
         return {"loss": loss, "logits": logits}
+
+    def state_dict(self, *args, **kwargs):
+        return self.peft_mm_model.state_dict(*args, **kwargs)
+
+    def load_state_dict(self, state_dict, *args, **kwargs):
+        return self.peft_mm_model.load_state_dict(state_dict, *args, **kwargs)
 
 
 def create_trainer(
@@ -135,17 +143,17 @@ def create_trainer(
         r=lora_r,
         lora_alpha=lora_alpha,
         lora_dropout=lora_dropout,
-        target_modules=list(lora_targets),
+        target_modules=list(lora_target_modules),
         bias="none",
         task_type=None,
     )
-    peft_model = get_peft_model(base_model.thinker, peft_config)
+    peft_mm_model = get_peft_model(base_model.model, peft_config)
 
-    for name, param in peft_model.named_parameters():
+    for name, param in peft_mm_model.named_parameters():
         if "audio_tower" in name and "lora" in name:
             param.requires_grad = False
 
-    train_model = VersoTrainModel(peft_model)
+    train_model = VersoTrainModel(base_model, peft_mm_model)
     data_dir = Path(data_dir)
     output_dir = Path(output_dir)
 
@@ -162,7 +170,7 @@ def create_trainer(
         per_device_eval_batch_size=batch_size,
         gradient_accumulation_steps=grad_accum,
         max_steps=max_steps,
-        num_train_epochs=num_epochs,
+        num_train_epochs=num_epochs if num_epochs is not None else 3,
         warmup_steps=warmup_steps,
         logging_steps=logging_steps,
         eval_strategy="steps" if not overfit else "no",
@@ -171,6 +179,7 @@ def create_trainer(
         save_total_limit=3,
         bf16=(dtype == "bfloat16"),
         fp16=(dtype == "float16"),
+        use_cpu=(device == "cpu"),
         remove_unused_columns=False,
         report_to=["wandb"] if wandb else ["none"],
         run_name=wandb_project if wandb else None,
@@ -192,7 +201,7 @@ def create_trainer(
         data_collator=collator,
     )
 
-    return trainer, peft_model
+    return trainer, peft_mm_model
 
 
 @click.command()
@@ -227,7 +236,7 @@ def create_trainer(
 def main(**kwargs):
     """lora fine-tune qwen3-asr for lyrics transcription."""
     if isinstance(kwargs.get("lora_targets"), str):
-        kwargs["lora_targets"] = tuple(kwargs["lora_targets"].split(","))
+        kwargs["lora_target_modules"] = tuple(kwargs.pop("lora_targets").split(","))
     trainer, peft_model = create_trainer(**kwargs)
 
     trainer.train(resume_from_checkpoint=kwargs.get("resume_from"))
