@@ -49,7 +49,7 @@ def encode_audio(
         input_features=inputs["input_features"].to(model.dtype),
         input_features_mask=inputs["input_features_mask"],
     )
-    features = output.last_hidden_state
+    features = output.pooler_output
     n_window = model.config.audio_config.n_window
     lengths = inputs["input_features_mask"].sum(-1)
     lengths = torch.tensor(
@@ -92,7 +92,6 @@ def tokenize_training_batch(
     processor,
     max_length: int = 2048,
     system_prompt: SystemPrompt = "default",
-    device: str = "cuda",
 ) -> dict:
     """build messages with expanded audio, tokenize via two-pass, create labels."""
     sys = SYSTEM_PROMPTS[system_prompt]
@@ -116,9 +115,9 @@ def tokenize_training_batch(
         labels[i, : prompt["attention_mask"][i].sum()] = -100
 
     return {
-        "input_ids": full["input_ids"].to(device),
-        "attention_mask": full["attention_mask"].to(device),
-        "labels": labels.to(device),
+        "input_ids": full["input_ids"],
+        "attention_mask": full["attention_mask"],
+        "labels": labels,
     }
 
 
@@ -134,7 +133,7 @@ def inject_cached_features(
     audio_mask = mm_model.get_placeholder_mask(
         input_ids, inputs_embeds=inputs_embeds, audio_features=cached_audio_features
     )
-    inputs_embeds = inputs_embeds.masked_scatter(audio_mask, cached_audio_features)
+    inputs_embeds = inputs_embeds.masked_scatter(audio_mask, cached_audio_features.to(inputs_embeds.dtype))
     return inputs_embeds
 
 
