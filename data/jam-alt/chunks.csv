@@ -1,0 +1,670 @@
+chunk_id,sample_index,source_name,artist,title,language,genre,license_type,audio_path,sample_rate,chunk_start,chunk_end,lyrics,line_count,lines_json
+000_HILA_-_Give_Me_the_Same_000,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_000.safetensors,16000,0.0,30.0,"Lay awake at night
+Wondering how could I
+Let it get this way
+Through all the pain
+I took all the blame",5,"[{""start"": 18.62, ""end"": 19.87, ""text"": ""Lay awake at night\n""}, {""start"": 20.84, ""end"": 22.13, ""text"": ""Wondering how could I\n""}, {""start"": 23.02, ""end"": 24.42, ""text"": ""Let it get this way\n""}, {""start"": 27.46, ""end"": 28.66, ""text"": ""Through all the pain\n""}, {""start"": 29.48, ""end"": 30.88, ""text"": ""I took all the blame\n""}]"
+000_HILA_-_Give_Me_the_Same_001,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_001.safetensors,16000,25.0,55.0,"Through all the pain
+I took all the blame
+While you cursed my last name
+I thought we could get better
+Stayed committed like a soldier
+Believed we're okay
+Now I know that you don't care
+At all
+
+Time wasted",9,"[{""start"": 27.46, ""end"": 28.66, ""text"": ""Through all the pain\n""}, {""start"": 29.48, ""end"": 30.88, ""text"": ""I took all the blame\n""}, {""start"": 31.94, ""end"": 33.42, ""text"": ""While you cursed my last name\n""}, {""start"": 36.19, ""end"": 37.86, ""text"": ""I thought we could get better\n""}, {""start"": 38.45, ""end"": 40.1, ""text"": ""Stayed committed like a soldier\n""}, {""start"": 40.97, ""end"": 42.31, ""text"": ""Believed we're okay\n""}, {""start"": 44.42, ""end"": 49.46, ""text"": ""Now I know that you don't care\n""}, {""start"": 50.48, ""end"": 52.56, ""text"": ""At all\n\n""}, {""start"": 53.57, ""end"": 54.83, ""text"": ""Time wasted\n""}]"
+000_HILA_-_Give_Me_the_Same_002,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_002.safetensors,16000,50.0,80.0,"At all
+
+Time wasted
+Gave all of my soul and my heart to someone that would never
+(Give me the same)
+I was a fool to believe that you would finally be the one to
+(Give me the same)
+Heartbroken now
+How you let me down
+But somehow, deep down, I still do",9,"[{""start"": 50.48, ""end"": 52.56, ""text"": ""At all\n\n""}, {""start"": 53.57, ""end"": 54.83, ""text"": ""Time wasted\n""}, {""start"": 55.24, ""end"": 60.98, ""text"": ""Gave all of my soul and my heart to someone that would never\n""}, {""start"": 61.11, ""end"": 62.14, ""text"": ""(Give me the same)\n""}, {""start"": 62.52, ""end"": 69.6, ""text"": ""I was a fool to believe that you would finally be the one to\n""}, {""start"": 69.95, ""end"": 71.12, ""text"": ""(Give me the same)\n""}, {""start"": 71.29, ""end"": 74.63, ""text"": ""Heartbroken now\n""}, {""start"": 75.79, ""end"": 79.04, ""text"": ""How you let me down\n""}, {""start"": 79.64, ""end"": 85.19, ""text"": ""But somehow, deep down, I still do\n""}]"
+000_HILA_-_Give_Me_the_Same_003,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_003.safetensors,16000,75.0,105.0,"How you let me down
+But somehow, deep down, I still do
+Love you
+
+Now you're out all night
+Telling your lies
+About the way I hurt you
+They couldn't see the way
+You made me feel ashamed
+For choosing to love you",9,"[{""start"": 75.79, ""end"": 79.04, ""text"": ""How you let me down\n""}, {""start"": 79.64, ""end"": 85.19, ""text"": ""But somehow, deep down, I still do\n""}, {""start"": 86.0, ""end"": 88.37, ""text"": ""Love you\n\n""}, {""start"": 91.89, ""end"": 93.36, ""text"": ""Now you're out all night\n""}, {""start"": 94.46, ""end"": 95.7, ""text"": ""Telling your lies\n""}, {""start"": 96.29, ""end"": 97.8, ""text"": ""About the way I hurt you\n""}, {""start"": 98.42, ""end"": 99.82, ""text"": ""They couldn't see the way\n""}, {""start"": 100.69, ""end"": 102.51, ""text"": ""You made me feel ashamed\n""}, {""start"": 103.06, ""end"": 105.16, ""text"": ""For choosing to love you\n""}]"
+000_HILA_-_Give_Me_the_Same_004,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_004.safetensors,16000,100.0,130.0,"You made me feel ashamed
+For choosing to love you
+I began to see clearer
+That you were just a liar
+Stuck in your ways
+So now I choose to walk away
+Forever
+
+Time wasted
+Gave all of my soul and my heart to someone that would never",9,"[{""start"": 100.69, ""end"": 102.51, ""text"": ""You made me feel ashamed\n""}, {""start"": 103.06, ""end"": 105.16, ""text"": ""For choosing to love you\n""}, {""start"": 107.44, ""end"": 108.98, ""text"": ""I began to see clearer\n""}, {""start"": 109.87, ""end"": 111.15, ""text"": ""That you were just a liar\n""}, {""start"": 112.12, ""end"": 113.78, ""text"": ""Stuck in your ways\n""}, {""start"": 115.33, ""end"": 120.37, ""text"": ""So now I choose to walk away\n""}, {""start"": 121.74, ""end"": 124.13, ""text"": ""Forever\n\n""}, {""start"": 124.66, ""end"": 125.94, ""text"": ""Time wasted\n""}, {""start"": 126.34, ""end"": 131.98, ""text"": ""Gave all of my soul and my heart to someone that would never\n""}]"
+000_HILA_-_Give_Me_the_Same_005,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_005.safetensors,16000,125.0,155.0,"Time wasted
+Gave all of my soul and my heart to someone that would never
+(Give me the same)
+I was a fool to believe that you would finally be the one to
+Give me the same
+Heartbroken now
+How you let me down
+But somehow, deep down, I still do",8,"[{""start"": 124.66, ""end"": 125.94, ""text"": ""Time wasted\n""}, {""start"": 126.34, ""end"": 131.98, ""text"": ""Gave all of my soul and my heart to someone that would never\n""}, {""start"": 132.21, ""end"": 133.38, ""text"": ""(Give me the same)\n""}, {""start"": 133.55, ""end"": 140.74, ""text"": ""I was a fool to believe that you would finally be the one to\n""}, {""start"": 141.17, ""end"": 142.27, ""text"": ""Give me the same\n""}, {""start"": 142.54, ""end"": 145.87, ""text"": ""Heartbroken now\n""}, {""start"": 146.89, ""end"": 150.14, ""text"": ""How you let me down\n""}, {""start"": 150.83, ""end"": 156.1, ""text"": ""But somehow, deep down, I still do\n""}]"
+000_HILA_-_Give_Me_the_Same_006,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_006.safetensors,16000,150.0,180.0,"How you let me down
+But somehow, deep down, I still do
+Love you
+
+How could you just throw it all away, babe
+(How could you throw it all away)
+I stayed with you through all the lies and pain, oh
+(Through all the lies and pain, oh)
+Tears roll down my eyes (down my eyes)",8,"[{""start"": 146.89, ""end"": 150.14, ""text"": ""How you let me down\n""}, {""start"": 150.83, ""end"": 156.1, ""text"": ""But somehow, deep down, I still do\n""}, {""start"": 157.13, ""end"": 159.41, ""text"": ""Love you\n\n""}, {""start"": 160.59, ""end"": 166.74, ""text"": ""How could you just throw it all away, babe\n""}, {""start"": 165.26, ""end"": 168.96, ""text"": ""(How could you throw it all away)\n""}, {""start"": 169.23, ""end"": 173.75, ""text"": ""I stayed with you through all the lies and pain, oh\n""}, {""start"": 173.94, ""end"": 177.48, ""text"": ""(Through all the lies and pain, oh)\n""}, {""start"": 177.94, ""end"": 182.48, ""text"": ""Tears roll down my eyes (down my eyes)\n""}]"
+000_HILA_-_Give_Me_the_Same_007,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_007.safetensors,16000,175.0,205.0,"(Through all the lies and pain, oh)
+Tears roll down my eyes (down my eyes)
+As I now realize
+Your love was never truly mine
+At all
+
+Time wasted
+Gave all of my soul and my heart to someone that would never
+(Give me the same)
+I was a fool to believe that you would finally be the one to",9,"[{""start"": 173.94, ""end"": 177.48, ""text"": ""(Through all the lies and pain, oh)\n""}, {""start"": 177.94, ""end"": 182.48, ""text"": ""Tears roll down my eyes (down my eyes)\n""}, {""start"": 182.48, ""end"": 184.72, ""text"": ""As I now realize\n""}, {""start"": 186.58, ""end"": 191.98, ""text"": ""Your love was never truly mine\n""}, {""start"": 192.65, ""end"": 195.81, ""text"": ""At all\n\n""}, {""start"": 195.81, ""end"": 197.28, ""text"": ""Time wasted\n""}, {""start"": 197.49, ""end"": 203.25, ""text"": ""Gave all of my soul and my heart to someone that would never\n""}, {""start"": 203.34, ""end"": 204.74, ""text"": ""(Give me the same)\n""}, {""start"": 204.74, ""end"": 211.93, ""text"": ""I was a fool to believe that you would finally be the one to\n""}]"
+000_HILA_-_Give_Me_the_Same_008,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_008.safetensors,16000,200.0,230.0,"Gave all of my soul and my heart to someone that would never
+(Give me the same)
+I was a fool to believe that you would finally be the one to
+(Give me the same)
+Heartbroken now (heartbroken now)
+How you let me down (oh)
+But somehow, deep down, I still do
+Love you",8,"[{""start"": 197.49, ""end"": 203.25, ""text"": ""Gave all of my soul and my heart to someone that would never\n""}, {""start"": 203.34, ""end"": 204.74, ""text"": ""(Give me the same)\n""}, {""start"": 204.74, ""end"": 211.93, ""text"": ""I was a fool to believe that you would finally be the one to\n""}, {""start"": 212.21, ""end"": 213.42, ""text"": ""(Give me the same)\n""}, {""start"": 213.51, ""end"": 218.46, ""text"": ""Heartbroken now (heartbroken now)\n""}, {""start"": 218.02, ""end"": 221.56, ""text"": ""How you let me down (oh)\n""}, {""start"": 221.93, ""end"": 227.84, ""text"": ""But somehow, deep down, I still do\n""}, {""start"": 228.3, ""end"": 230.55, ""text"": ""Love you\n""}]"
+000_HILA_-_Give_Me_the_Same_009,0,HILA_-_Give_Me_the_Same,HILA,Give Me The Same,en,Pop,CC BY-ND,audio/000_HILA_-_Give_Me_the_Same_009.safetensors,16000,225.0,255.0,"But somehow, deep down, I still do
+Love you",2,"[{""start"": 221.93, ""end"": 227.84, ""text"": ""But somehow, deep down, I still do\n""}, {""start"": 228.3, ""end"": 230.55, ""text"": ""Love you\n""}]"
+001_Quentin_Hannappe_-_Keep_On_000,1,Quentin_Hannappe_-_Keep_On,Quentin Hannappe,Keep On,en,Pop,CC BY-NC-ND,audio/001_Quentin_Hannappe_-_Keep_On_000.safetensors,16000,0.0,30.0,"Keep on working on your dreams and don't run away (mmm-mmm-mmm-mmm)
+Keep on following your dreams and don't go astray (mmm-mmm-mmm-mmm)
+
+Searching everywhere for a peace of mind",3,"[{""start"": 10.18, ""end"": 18.67, ""text"": ""Keep on working on your dreams and don't run away (mmm-mmm-mmm-mmm)\n""}, {""start"": 19.52, ""end"": 27.78, ""text"": ""Keep on following your dreams and don't go astray (mmm-mmm-mmm-mmm)\n\n""}, {""start"": 28.68, ""end"": 32.07, ""text"": ""Searching everywhere for a peace of mind\n""}]"
+001_Quentin_Hannappe_-_Keep_On_001,1,Quentin_Hannappe_-_Keep_On,Quentin Hannappe,Keep On,en,Pop,CC BY-NC-ND,audio/001_Quentin_Hannappe_-_Keep_On_001.safetensors,16000,25.0,55.0,"Keep on following your dreams and don't go astray (mmm-mmm-mmm-mmm)
+
+Searching everywhere for a peace of mind
+It's already there, but we cannot find
+I keep struggling for my life, but I'm a strong man today",4,"[{""start"": 19.52, ""end"": 27.78, ""text"": ""Keep on following your dreams and don't go astray (mmm-mmm-mmm-mmm)\n\n""}, {""start"": 28.68, ""end"": 32.07, ""text"": ""Searching everywhere for a peace of mind\n""}, {""start"": 37.9, ""end"": 41.64, ""text"": ""It's already there, but we cannot find\n""}, {""start"": 46.45, ""end"": 50.71, ""text"": ""I keep struggling for my life, but I'm a strong man today\n""}]"
+001_Quentin_Hannappe_-_Keep_On_002,1,Quentin_Hannappe_-_Keep_On,Quentin Hannappe,Keep On,en,Pop,CC BY-NC-ND,audio/001_Quentin_Hannappe_-_Keep_On_002.safetensors,16000,50.0,80.0,"I keep struggling for my life, but I'm a strong man today
+I keep fighting for my rights, so much songs to play
+
+So many problems
+So many close friends
+And when it's gonna rain
+How many gonna stand
+So many problems
+So many close friends
+And when it's gonna rain",9,"[{""start"": 46.45, ""end"": 50.71, ""text"": ""I keep struggling for my life, but I'm a strong man today\n""}, {""start"": 55.61, ""end"": 59.92, ""text"": ""I keep fighting for my rights, so much songs to play\n\n""}, {""start"": 65.26, ""end"": 66.61, ""text"": ""So many problems\n""}, {""start"": 67.53, ""end"": 69.4, ""text"": ""So many close friends\n""}, {""start"": 69.9, ""end"": 71.69, ""text"": ""And when it's gonna rain\n""}, {""start"": 72.18, ""end"": 73.44, ""text"": ""How many gonna stand\n""}, {""start"": 74.43, ""end"": 75.71, ""text"": ""So many problems\n""}, {""start"": 76.69, ""end"": 78.54, ""text"": ""So many close friends\n""}, {""start"": 79.03, ""end"": 80.81, ""text"": ""And when it's gonna rain\n""}]"
+001_Quentin_Hannappe_-_Keep_On_003,1,Quentin_Hannappe_-_Keep_On,Quentin Hannappe,Keep On,en,Pop,CC BY-NC-ND,audio/001_Quentin_Hannappe_-_Keep_On_003.safetensors,16000,75.0,105.0,"So many problems
+So many close friends
+And when it's gonna rain
+How many gonna stand
+
+Keep on working on your dreams and don't run away (mmm-mmm-mmm-mmm)
+Keep on following your dreams and don't go astray (mmm-mmm-mmm-mmm)",6,"[{""start"": 74.43, ""end"": 75.71, ""text"": ""So many problems\n""}, {""start"": 76.69, ""end"": 78.54, ""text"": ""So many close friends\n""}, {""start"": 79.03, ""end"": 80.81, ""text"": ""And when it's gonna rain\n""}, {""start"": 81.36, ""end"": 82.44, ""text"": ""How many gonna stand\n\n""}, {""start"": 92.49, ""end"": 100.84, ""text"": ""Keep on working on your dreams and don't run away (mmm-mmm-mmm-mmm)\n""}, {""start"": 101.88, ""end"": 110.0, ""text"": ""Keep on following your dreams and don't go astray (mmm-mmm-mmm-mmm)\n\n""}]"
+001_Quentin_Hannappe_-_Keep_On_004,1,Quentin_Hannappe_-_Keep_On,Quentin Hannappe,Keep On,en,Pop,CC BY-NC-ND,audio/001_Quentin_Hannappe_-_Keep_On_004.safetensors,16000,100.0,130.0,"Keep on working on your dreams and don't run away (mmm-mmm-mmm-mmm)
+Keep on following your dreams and don't go astray (mmm-mmm-mmm-mmm)
+
+Sit back and watch what happen those days
+How can I relax for the childrens of today
+We're smart enough to find our own line",5,"[{""start"": 92.49, ""end"": 100.84, ""text"": ""Keep on working on your dreams and don't run away (mmm-mmm-mmm-mmm)\n""}, {""start"": 101.88, ""end"": 110.0, ""text"": ""Keep on following your dreams and don't go astray (mmm-mmm-mmm-mmm)\n\n""}, {""start"": 111.24, ""end"": 114.36, ""text"": ""Sit back and watch what happen those days\n""}, {""start"": 120.17, ""end"": 124.41, ""text"": ""How can I relax for the childrens of today\n""}, {""start"": 129.06, ""end"": 132.57, ""text"": ""We're smart enough to find our own line\n""}]"
+001_Quentin_Hannappe_-_Keep_On_005,1,Quentin_Hannappe_-_Keep_On,Quentin Hannappe,Keep On,en,Pop,CC BY-NC-ND,audio/001_Quentin_Hannappe_-_Keep_On_005.safetensors,16000,125.0,155.0,"We're smart enough to find our own line
+We make art and stuff, but they just stay blind
+
+So many problems
+So many close friends
+And when it's gonna rain
+How many gonna stand",6,"[{""start"": 129.06, ""end"": 132.57, ""text"": ""We're smart enough to find our own line\n""}, {""start"": 138.47, ""end"": 142.18, ""text"": ""We make art and stuff, but they just stay blind\n\n""}, {""start"": 147.55, ""end"": 148.92, ""text"": ""So many problems\n""}, {""start"": 149.82, ""end"": 151.72, ""text"": ""So many close friends\n""}, {""start"": 152.19, ""end"": 153.98, ""text"": ""And when it's gonna rain\n""}, {""start"": 154.49, ""end"": 155.62, ""text"": ""How many gonna stand\n""}]"
+001_Quentin_Hannappe_-_Keep_On_006,1,Quentin_Hannappe_-_Keep_On,Quentin Hannappe,Keep On,en,Pop,CC BY-NC-ND,audio/001_Quentin_Hannappe_-_Keep_On_006.safetensors,16000,150.0,180.0,"So many close friends
+And when it's gonna rain
+How many gonna stand
+So many problems
+So many close friends
+And when it's gonna rain
+How many gonna stand",7,"[{""start"": 149.82, ""end"": 151.72, ""text"": ""So many close friends\n""}, {""start"": 152.19, ""end"": 153.98, ""text"": ""And when it's gonna rain\n""}, {""start"": 154.49, ""end"": 155.62, ""text"": ""How many gonna stand\n""}, {""start"": 156.73, ""end"": 158.05, ""text"": ""So many problems\n""}, {""start"": 158.97, ""end"": 160.83, ""text"": ""So many close friends\n""}, {""start"": 161.34, ""end"": 163.12, ""text"": ""And when it's gonna rain\n""}, {""start"": 163.62, ""end"": 164.73, ""text"": ""How many gonna stand\n""}]"
+002_Songwriterz_-_Back_In_Time_000,2,Songwriterz_-_Back_In_Time,Songwriterz,Back In Time,en,Pop,CC BY-ND,audio/002_Songwriterz_-_Back_In_Time_000.safetensors,16000,0.0,30.0,"Honey, I told you something
+Sorry I didn't hear
+Maybe there was something
+Yeah-yeah-yeah, stuck in your ear
+Why is it every time you say you do, you don't?
+Maybe I just thought that you were talking on the phone",6,"[{""start"": 10.4, ""end"": 12.65, ""text"": ""Honey, I told you something\n""}, {""start"": 13.01, ""end"": 15.38, ""text"": ""Sorry I didn't hear\n""}, {""start"": 15.97, ""end"": 17.85, ""text"": ""Maybe there was something\n""}, {""start"": 17.85, ""end"": 20.92, ""text"": ""Yeah-yeah-yeah, stuck in your ear\n""}, {""start"": 21.54, ""end"": 26.85, ""text"": ""Why is it every time you say you do, you don't?\n""}, {""start"": 27.04, ""end"": 32.05, ""text"": ""Maybe I just thought that you were talking on the phone\n\n""}]"
+002_Songwriterz_-_Back_In_Time_001,2,Songwriterz_-_Back_In_Time,Songwriterz,Back In Time,en,Pop,CC BY-ND,audio/002_Songwriterz_-_Back_In_Time_001.safetensors,16000,25.0,55.0,"Why is it every time you say you do, you don't?
+Maybe I just thought that you were talking on the phone
+
+Honey, you're looking lovely tonight
+Sorry, you're wastin' time
+Baby, this ain't your lucky night
+Well, tryin' ain't a crime
+Why is it every time I'd like to do, you don't?
+Maybe you could try a little romance and a comb",8,"[{""start"": 21.54, ""end"": 26.85, ""text"": ""Why is it every time you say you do, you don't?\n""}, {""start"": 27.04, ""end"": 32.05, ""text"": ""Maybe I just thought that you were talking on the phone\n\n""}, {""start"": 33.97, ""end"": 36.82, ""text"": ""Honey, you're looking lovely tonight\n""}, {""start"": 36.63, ""end"": 39.37, ""text"": ""Sorry, you're wastin' time\n""}, {""start"": 39.5, ""end"": 42.23, ""text"": ""Baby, this ain't your lucky night\n""}, {""start"": 41.98, ""end"": 44.72, ""text"": ""Well, tryin' ain't a crime\n""}, {""start"": 45.08, ""end"": 50.02, ""text"": ""Why is it every time I'd like to do, you don't?\n""}, {""start"": 50.64, ""end"": 55.33, ""text"": ""Maybe you could try a little romance and a comb\n\n""}]"
+002_Songwriterz_-_Back_In_Time_002,2,Songwriterz_-_Back_In_Time,Songwriterz,Back In Time,en,Pop,CC BY-ND,audio/002_Songwriterz_-_Back_In_Time_002.safetensors,16000,50.0,80.0,"Why is it every time I'd like to do, you don't?
+Maybe you could try a little romance and a comb
+
+Let's go back in time
+Way back when we were
+La-la-la-la-la, la, la-la
+Now it's married life
+And a daily strife, to be
+La-la-la-la-la, la-la-la-la-la, la-la
+La-la-la-la-la, la, la-la",9,"[{""start"": 45.08, ""end"": 50.02, ""text"": ""Why is it every time I'd like to do, you don't?\n""}, {""start"": 50.64, ""end"": 55.33, ""text"": ""Maybe you could try a little romance and a comb\n\n""}, {""start"": 55.33, ""end"": 58.57, ""text"": ""Let's go back in time\n""}, {""start"": 58.98, ""end"": 61.72, ""text"": ""Way back when we were\n""}, {""start"": 61.72, ""end"": 65.51, ""text"": ""La-la-la-la-la, la, la-la\n""}, {""start"": 66.44, ""end"": 69.21, ""text"": ""Now it's married life\n""}, {""start"": 69.21, ""end"": 72.81, ""text"": ""And a daily strife, to be\n""}, {""start"": 72.81, ""end"": 78.32, ""text"": ""La-la-la-la-la, la-la-la-la-la, la-la\n""}, {""start"": 78.32, ""end"": 82.15, ""text"": ""La-la-la-la-la, la, la-la\n\n""}]"
+002_Songwriterz_-_Back_In_Time_003,2,Songwriterz_-_Back_In_Time,Songwriterz,Back In Time,en,Pop,CC BY-ND,audio/002_Songwriterz_-_Back_In_Time_003.safetensors,16000,75.0,105.0,"La-la-la-la-la, la-la-la-la-la, la-la
+La-la-la-la-la, la, la-la
+
+Honey, you're getting older
+Yeah, and you're still 29
+And maybe things are colder
+But honey, still you're mine
+Guess it's easy to forget
+We're more than man and wife
+Could it be the la-la magic keeping love alive?",9,"[{""start"": 72.81, ""end"": 78.32, ""text"": ""La-la-la-la-la, la-la-la-la-la, la-la\n""}, {""start"": 78.32, ""end"": 82.15, ""text"": ""La-la-la-la-la, la, la-la\n\n""}, {""start"": 86.68, ""end"": 89.15, ""text"": ""Honey, you're getting older\n""}, {""start"": 89.01, ""end"": 91.55, ""text"": ""Yeah, and you're still 29\n""}, {""start"": 92.08, ""end"": 94.57, ""text"": ""And maybe things are colder\n""}, {""start"": 94.8, ""end"": 97.25, ""text"": ""But honey, still you're mine\n""}, {""start"": 97.76, ""end"": 100.12, ""text"": ""Guess it's easy to forget\n""}, {""start"": 100.4, ""end"": 102.6, ""text"": ""We're more than man and wife\n""}, {""start"": 103.3, ""end"": 107.84, ""text"": ""Could it be the la-la magic keeping love alive?\n\n""}]"
+002_Songwriterz_-_Back_In_Time_004,2,Songwriterz_-_Back_In_Time,Songwriterz,Back In Time,en,Pop,CC BY-ND,audio/002_Songwriterz_-_Back_In_Time_004.safetensors,16000,100.0,130.0,"Guess it's easy to forget
+We're more than man and wife
+Could it be the la-la magic keeping love alive?
+
+Let's go back in time
+Way back when we were
+La-la-la-la-la, la, la-la
+Back when you and I
+Still had time to be
+La-la-la-la-la, la-la-la-la-la, la-la",9,"[{""start"": 97.76, ""end"": 100.12, ""text"": ""Guess it's easy to forget\n""}, {""start"": 100.4, ""end"": 102.6, ""text"": ""We're more than man and wife\n""}, {""start"": 103.3, ""end"": 107.84, ""text"": ""Could it be the la-la magic keeping love alive?\n\n""}, {""start"": 108.0, ""end"": 111.24, ""text"": ""Let's go back in time\n""}, {""start"": 111.67, ""end"": 114.29, ""text"": ""Way back when we were\n""}, {""start"": 114.43, ""end"": 118.1, ""text"": ""La-la-la-la-la, la, la-la\n""}, {""start"": 119.08, ""end"": 122.24, ""text"": ""Back when you and I\n""}, {""start"": 122.59, ""end"": 125.48, ""text"": ""Still had time to be\n""}, {""start"": 125.48, ""end"": 131.01, ""text"": ""La-la-la-la-la, la-la-la-la-la, la-la\n""}]"
+002_Songwriterz_-_Back_In_Time_005,2,Songwriterz_-_Back_In_Time,Songwriterz,Back In Time,en,Pop,CC BY-ND,audio/002_Songwriterz_-_Back_In_Time_005.safetensors,16000,125.0,155.0,"Still had time to be
+La-la-la-la-la, la-la-la-la-la, la-la
+La-la-la-la-la, la, la-la",3,"[{""start"": 122.59, ""end"": 125.48, ""text"": ""Still had time to be\n""}, {""start"": 125.48, ""end"": 131.01, ""text"": ""La-la-la-la-la, la-la-la-la-la, la-la\n""}, {""start"": 131.04, ""end"": 134.64, ""text"": ""La-la-la-la-la, la, la-la\n\n""}]"
+002_Songwriterz_-_Back_In_Time_006,2,Songwriterz_-_Back_In_Time,Songwriterz,Back In Time,en,Pop,CC BY-ND,audio/002_Songwriterz_-_Back_In_Time_006.safetensors,16000,150.0,180.0,"Let's go back in time
+Way back when
+We were
+La-la-la-la-la, la, la-la
+Back when you and I
+Still had time to be
+La-la-la-la-la
+
+Let's go back in time",8,"[{""start"": 157.95, ""end"": 161.27, ""text"": ""Let's go back in time\n""}, {""start"": 161.6, ""end"": 163.54, ""text"": ""Way back when\n""}, {""start"": 163.54, ""end"": 164.35, ""text"": ""We were\n""}, {""start"": 164.35, ""end"": 168.09, ""text"": ""La-la-la-la-la, la, la-la\n""}, {""start"": 169.04, ""end"": 172.31, ""text"": ""Back when you and I\n""}, {""start"": 172.54, ""end"": 175.46, ""text"": ""Still had time to be\n""}, {""start"": 175.46, ""end"": 177.36, ""text"": ""La-la-la-la-la\n\n""}, {""start"": 177.36, ""end"": 180.67, ""text"": ""Let's go back in time\n""}]"
+002_Songwriterz_-_Back_In_Time_007,2,Songwriterz_-_Back_In_Time,Songwriterz,Back In Time,en,Pop,CC BY-ND,audio/002_Songwriterz_-_Back_In_Time_007.safetensors,16000,175.0,205.0,"Still had time to be
+La-la-la-la-la
+
+Let's go back in time
+Way back when we were
+La-la-la-la-la, la, la-la
+Now it's married life
+Still we have to try, to be
+La-la-la-la-la, la-la-la-la-la, la-la
+La-la-la-la-la, la, la-la",9,"[{""start"": 172.54, ""end"": 175.46, ""text"": ""Still had time to be\n""}, {""start"": 175.46, ""end"": 177.36, ""text"": ""La-la-la-la-la\n\n""}, {""start"": 177.36, ""end"": 180.67, ""text"": ""Let's go back in time\n""}, {""start"": 181.0, ""end"": 183.78, ""text"": ""Way back when we were\n""}, {""start"": 183.78, ""end"": 187.4, ""text"": ""La-la-la-la-la, la, la-la\n""}, {""start"": 188.46, ""end"": 191.18, ""text"": ""Now it's married life\n""}, {""start"": 191.18, ""end"": 194.86, ""text"": ""Still we have to try, to be\n""}, {""start"": 194.86, ""end"": 200.4, ""text"": ""La-la-la-la-la, la-la-la-la-la, la-la\n""}, {""start"": 200.4, ""end"": 203.92, ""text"": ""La-la-la-la-la, la, la-la\n""}]"
+003_Kinematic_-_Peyote_000,3,Kinematic_-_Peyote,KINEMATIC,Peyote,en,Rock,CC BY-ND,audio/003_Kinematic_-_Peyote_000.safetensors,16000,0.0,30.0,I'm asleep at the wheel and there's a curve in the highway,1,"[{""start"": 22.84, ""end"": 26.99, ""text"": ""I'm asleep at the wheel and there's a curve in the highway\n""}]"
+003_Kinematic_-_Peyote_001,3,Kinematic_-_Peyote,KINEMATIC,Peyote,en,Rock,CC BY-ND,audio/003_Kinematic_-_Peyote_001.safetensors,16000,25.0,55.0,"I'm asleep at the wheel and there's a curve in the highway
+Yet we tear through the night like a peyote migraine
+How much further is it, aching, so exquisite
+I hope we can stop in time
+
+Now you don't want to dance, 'cause we're looking right through you",5,"[{""start"": 22.84, ""end"": 26.99, ""text"": ""I'm asleep at the wheel and there's a curve in the highway\n""}, {""start"": 30.15, ""end"": 34.81, ""text"": ""Yet we tear through the night like a peyote migraine\n""}, {""start"": 37.09, ""end"": 44.2, ""text"": ""How much further is it, aching, so exquisite\n""}, {""start"": 44.98, ""end"": 49.1, ""text"": ""I hope we can stop in time\n\n""}, {""start"": 52.36, ""end"": 56.95, ""text"": ""Now you don't want to dance, 'cause we're looking right through you\n""}]"
+003_Kinematic_-_Peyote_002,3,Kinematic_-_Peyote,KINEMATIC,Peyote,en,Rock,CC BY-ND,audio/003_Kinematic_-_Peyote_002.safetensors,16000,50.0,80.0,"Now you don't want to dance, 'cause we're looking right through you
+Oh-oh-oh-oh-oh, and the clothes that you wear, we don't mean to stare
+
+Now the sky is on fire and the desert is freezing",3,"[{""start"": 52.36, ""end"": 56.95, ""text"": ""Now you don't want to dance, 'cause we're looking right through you\n""}, {""start"": 57.97, ""end"": 64.21, ""text"": ""Oh-oh-oh-oh-oh, and the clothes that you wear, we don't mean to stare\n\n""}, {""start"": 74.48, ""end"": 78.66, ""text"": ""Now the sky is on fire and the desert is freezing\n""}]"
+003_Kinematic_-_Peyote_003,3,Kinematic_-_Peyote,KINEMATIC,Peyote,en,Rock,CC BY-ND,audio/003_Kinematic_-_Peyote_003.safetensors,16000,75.0,105.0,"Now the sky is on fire and the desert is freezing
+Wonder how I'm alive, when I'm not even breathing
+How much further is it, aching, so exquisite
+I hope we can stop in time
+
+Now you don't want to dance, 'cause we're looking right through you",5,"[{""start"": 74.48, ""end"": 78.66, ""text"": ""Now the sky is on fire and the desert is freezing\n""}, {""start"": 81.91, ""end"": 86.05, ""text"": ""Wonder how I'm alive, when I'm not even breathing\n""}, {""start"": 88.78, ""end"": 95.96, ""text"": ""How much further is it, aching, so exquisite\n""}, {""start"": 96.65, ""end"": 100.93, ""text"": ""I hope we can stop in time\n\n""}, {""start"": 104.02, ""end"": 108.88, ""text"": ""Now you don't want to dance, 'cause we're looking right through you\n""}]"
+003_Kinematic_-_Peyote_004,3,Kinematic_-_Peyote,KINEMATIC,Peyote,en,Rock,CC BY-ND,audio/003_Kinematic_-_Peyote_004.safetensors,16000,100.0,130.0,"I hope we can stop in time
+
+Now you don't want to dance, 'cause we're looking right through you
+Oh-oh-oh-oh-oh, and the clothes that you wear, we don't mean to stare
+Oh-oh-oh-oh-oh, but the people you know, they say what they want to
+Oh-oh-oh-oh-oh, 'cause the truth of it is, we don't really care",5,"[{""start"": 96.65, ""end"": 100.93, ""text"": ""I hope we can stop in time\n\n""}, {""start"": 104.02, ""end"": 108.88, ""text"": ""Now you don't want to dance, 'cause we're looking right through you\n""}, {""start"": 109.58, ""end"": 116.05, ""text"": ""Oh-oh-oh-oh-oh, and the clothes that you wear, we don't mean to stare\n""}, {""start"": 117.05, ""end"": 123.53, ""text"": ""Oh-oh-oh-oh-oh, but the people you know, they say what they want to\n""}, {""start"": 124.31, ""end"": 130.98, ""text"": ""Oh-oh-oh-oh-oh, 'cause the truth of it is, we don't really care\n""}]"
+003_Kinematic_-_Peyote_005,3,Kinematic_-_Peyote,KINEMATIC,Peyote,en,Rock,CC BY-ND,audio/003_Kinematic_-_Peyote_005.safetensors,16000,125.0,155.0,"Oh-oh-oh-oh-oh, 'cause the truth of it is, we don't really care",1,"[{""start"": 124.31, ""end"": 130.98, ""text"": ""Oh-oh-oh-oh-oh, 'cause the truth of it is, we don't really care\n""}]"
+004_Avercage_-_Embers_001,4,Avercage_-_Embers,Avercage,Embers,en,Rock,CC BY-NC-SA,audio/004_Avercage_-_Embers_001.safetensors,16000,25.0,55.0,"Through days of thunders
+Continuing stolid smiles to wear
+We're going on
+We nearly carried it to the end
+
+And every whisper
+And every beat of windy heart",6,"[{""start"": 32.45, ""end"": 34.1, ""text"": ""Through days of thunders\n""}, {""start"": 34.26, ""end"": 40.1, ""text"": ""Continuing stolid smiles to wear\n""}, {""start"": 40.55, ""end"": 42.44, ""text"": ""We're going on\n""}, {""start"": 43.04, ""end"": 46.98, ""text"": ""We nearly carried it to the end\n\n""}, {""start"": 47.32, ""end"": 48.88, ""text"": ""And every whisper\n""}, {""start"": 49.06, ""end"": 54.91, ""text"": ""And every beat of windy heart\n""}]"
+004_Avercage_-_Embers_002,4,Avercage_-_Embers,Avercage,Embers,en,Rock,CC BY-NC-SA,audio/004_Avercage_-_Embers_002.safetensors,16000,50.0,80.0,"And every beat of windy heart
+We're holding on
+For the moment when we unite
+
+No face
+Is seen at dusk of a raining day
+No name
+Is spoken in a loud voice
+Still, still
+
+One day it all",9,"[{""start"": 49.06, ""end"": 54.91, ""text"": ""And every beat of windy heart\n""}, {""start"": 55.3, ""end"": 57.39, ""text"": ""We're holding on\n""}, {""start"": 57.76, ""end"": 64.33, ""text"": ""For the moment when we unite\n\n""}, {""start"": 64.51, ""end"": 66.06, ""text"": ""No face\n""}, {""start"": 66.06, ""end"": 69.5, ""text"": ""Is seen at dusk of a raining day\n""}, {""start"": 69.67, ""end"": 71.28, ""text"": ""No name\n""}, {""start"": 71.66, ""end"": 75.5, ""text"": ""Is spoken in a loud voice\n""}, {""start"": 75.5, ""end"": 77.37, ""text"": ""Still, still\n\n""}, {""start"": 77.37, ""end"": 80.12, ""text"": ""One day it all\n""}]"
+004_Avercage_-_Embers_003,4,Avercage_-_Embers,Avercage,Embers,en,Rock,CC BY-NC-SA,audio/004_Avercage_-_Embers_003.safetensors,16000,75.0,105.0,"Is spoken in a loud voice
+Still, still
+
+One day it all
+Will gone forever, will gone forever
+Don't close your eyes
+You'll gone forever, you'll gone forever
+
+Just reach the border
+To throw your past and go ahead
+Hey, light your heart",9,"[{""start"": 71.66, ""end"": 75.5, ""text"": ""Is spoken in a loud voice\n""}, {""start"": 75.5, ""end"": 77.37, ""text"": ""Still, still\n\n""}, {""start"": 77.37, ""end"": 80.12, ""text"": ""One day it all\n""}, {""start"": 80.36, ""end"": 84.77, ""text"": ""Will gone forever, will gone forever\n""}, {""start"": 84.77, ""end"": 87.47, ""text"": ""Don't close your eyes\n""}, {""start"": 87.81, ""end"": 95.15, ""text"": ""You'll gone forever, you'll gone forever\n\n""}, {""start"": 95.15, ""end"": 96.91, ""text"": ""Just reach the border\n""}, {""start"": 96.91, ""end"": 102.81, ""text"": ""To throw your past and go ahead\n""}, {""start"": 103.25, ""end"": 105.25, ""text"": ""Hey, light your heart\n""}]"
+004_Avercage_-_Embers_004,4,Avercage_-_Embers,Avercage,Embers,en,Rock,CC BY-NC-SA,audio/004_Avercage_-_Embers_004.safetensors,16000,100.0,130.0,"To throw your past and go ahead
+Hey, light your heart
+As we're led by a winding thread
+
+No face
+Is seen at dusk of a raining day
+No name
+Is spoken with the loud voice
+Still, still
+
+One day it all
+Will gone forever, will gone forever",10,"[{""start"": 96.91, ""end"": 102.81, ""text"": ""To throw your past and go ahead\n""}, {""start"": 103.25, ""end"": 105.25, ""text"": ""Hey, light your heart\n""}, {""start"": 105.58, ""end"": 110.74, ""text"": ""As we're led by a winding thread\n\n""}, {""start"": 112.47, ""end"": 114.11, ""text"": ""No face\n""}, {""start"": 114.11, ""end"": 117.51, ""text"": ""Is seen at dusk of a raining day\n""}, {""start"": 117.51, ""end"": 119.51, ""text"": ""No name\n""}, {""start"": 119.67, ""end"": 123.51, ""text"": ""Is spoken with the loud voice\n""}, {""start"": 123.63, ""end"": 125.4, ""text"": ""Still, still\n\n""}, {""start"": 125.4, ""end"": 128.06, ""text"": ""One day it all\n""}, {""start"": 128.38, ""end"": 132.82, ""text"": ""Will gone forever, will gone forever\n""}]"
+004_Avercage_-_Embers_005,4,Avercage_-_Embers,Avercage,Embers,en,Rock,CC BY-NC-SA,audio/004_Avercage_-_Embers_005.safetensors,16000,125.0,155.0,"Still, still
+
+One day it all
+Will gone forever, will gone forever
+Don't close your eyes
+You'll gone forever, you'll gone forever",5,"[{""start"": 123.63, ""end"": 125.4, ""text"": ""Still, still\n\n""}, {""start"": 125.4, ""end"": 128.06, ""text"": ""One day it all\n""}, {""start"": 128.38, ""end"": 132.82, ""text"": ""Will gone forever, will gone forever\n""}, {""start"": 132.82, ""end"": 135.59, ""text"": ""Don't close your eyes\n""}, {""start"": 135.83, ""end"": 143.67, ""text"": ""You'll gone forever, you'll gone forever\n\n""}]"
+004_Avercage_-_Embers_006,4,Avercage_-_Embers,Avercage,Embers,en,Rock,CC BY-NC-SA,audio/004_Avercage_-_Embers_006.safetensors,16000,150.0,180.0,"And we are one, so I promise",1,"[{""start"": 169.22, ""end"": 179.27, ""text"": ""And we are one, so I promise\n""}]"
+004_Avercage_-_Embers_007,4,Avercage_-_Embers,Avercage,Embers,en,Rock,CC BY-NC-SA,audio/004_Avercage_-_Embers_007.safetensors,16000,175.0,205.0,"And we are one, so I promise
+Mmm-ah, ah, ah-ah-ah
+
+One day it all
+Will gone forever, will gone forever
+Don't close your eyes
+You'll gone forever, you'll gone forever",6,"[{""start"": 169.22, ""end"": 179.27, ""text"": ""And we are one, so I promise\n""}, {""start"": 182.66, ""end"": 189.26, ""text"": ""Mmm-ah, ah, ah-ah-ah\n\n""}, {""start"": 189.26, ""end"": 192.9, ""text"": ""One day it all\n""}, {""start"": 193.35, ""end"": 199.34, ""text"": ""Will gone forever, will gone forever\n""}, {""start"": 199.67, ""end"": 203.13, ""text"": ""Don't close your eyes\n""}, {""start"": 203.46, ""end"": 209.13, ""text"": ""You'll gone forever, you'll gone forever\n\n""}]"
+004_Avercage_-_Embers_008,4,Avercage_-_Embers,Avercage,Embers,en,Rock,CC BY-NC-SA,audio/004_Avercage_-_Embers_008.safetensors,16000,200.0,230.0,"Don't close your eyes
+You'll gone forever, you'll gone forever
+
+There's no more pain
+Which lasts forever
+And never severs
+Once in the end
+The flame was rendered
+But living embers
+Will burn",9,"[{""start"": 199.67, ""end"": 203.13, ""text"": ""Don't close your eyes\n""}, {""start"": 203.46, ""end"": 209.13, ""text"": ""You'll gone forever, you'll gone forever\n\n""}, {""start"": 209.45, ""end"": 213.45, ""text"": ""There's no more pain\n""}, {""start"": 213.67, ""end"": 215.89, ""text"": ""Which lasts forever\n""}, {""start"": 216.13, ""end"": 219.67, ""text"": ""And never severs\n""}, {""start"": 219.67, ""end"": 223.53, ""text"": ""Once in the end\n""}, {""start"": 223.74, ""end"": 226.15, ""text"": ""The flame was rendered\n""}, {""start"": 226.15, ""end"": 228.76, ""text"": ""But living embers\n""}, {""start"": 228.92, ""end"": 230.58, ""text"": ""Will burn\n""}]"
+004_Avercage_-_Embers_009,4,Avercage_-_Embers,Avercage,Embers,en,Rock,CC BY-NC-SA,audio/004_Avercage_-_Embers_009.safetensors,16000,225.0,255.0,"The flame was rendered
+But living embers
+Will burn",3,"[{""start"": 223.74, ""end"": 226.15, ""text"": ""The flame was rendered\n""}, {""start"": 226.15, ""end"": 228.76, ""text"": ""But living embers\n""}, {""start"": 228.92, ""end"": 230.58, ""text"": ""Will burn\n""}]"
+005_Color_Out_-_Falling_Star_000,5,Color_Out_-_Falling_Star,Colour Out,Falling Star,en,Rock,CC BY-NC-ND,audio/005_Color_Out_-_Falling_Star_000.safetensors,16000,0.0,30.0,"Someday you'll come back here
+And you'll open up your arms
+And you'll laugh and say I knew it wouldn't take you long",3,"[{""start"": 13.7, ""end"": 17.76, ""text"": ""Someday you'll come back here\n""}, {""start"": 19.59, ""end"": 22.78, ""text"": ""And you'll open up your arms\n""}, {""start"": 25.61, ""end"": 31.18, ""text"": ""And you'll laugh and say I knew it wouldn't take you long\n""}]"
+005_Color_Out_-_Falling_Star_001,5,Color_Out_-_Falling_Star,Colour Out,Falling Star,en,Rock,CC BY-NC-ND,audio/005_Color_Out_-_Falling_Star_001.safetensors,16000,25.0,55.0,"And you'll laugh and say I knew it wouldn't take you long
+To realize I was gone
+And it's only been three years (it's only been three years)
+But for me it's been so long (so long, so long)
+And I remember it like yesterday
+Oh, you could say",6,"[{""start"": 25.61, ""end"": 31.18, ""text"": ""And you'll laugh and say I knew it wouldn't take you long\n""}, {""start"": 31.93, ""end"": 34.45, ""text"": ""To realize I was gone\n""}, {""start"": 37.62, ""end"": 42.24, ""text"": ""And it's only been three years (it's only been three years)\n""}, {""start"": 43.68, ""end"": 47.92, ""text"": ""But for me it's been so long (so long, so long)\n""}, {""start"": 49.55, ""end"": 53.26, ""text"": ""And I remember it like yesterday\n""}, {""start"": 53.52, ""end"": 55.19, ""text"": ""Oh, you could say\n""}]"
+005_Color_Out_-_Falling_Star_002,5,Color_Out_-_Falling_Star,Colour Out,Falling Star,en,Rock,CC BY-NC-ND,audio/005_Color_Out_-_Falling_Star_002.safetensors,16000,50.0,80.0,"And I remember it like yesterday
+Oh, you could say
+I've been holding on (holding on)
+
+And I waited all of my life
+For you to make it right
+But the time has come and gone
+And it's faded and lost all it's light
+A star that shined so bright
+Falls from the sky",9,"[{""start"": 49.55, ""end"": 53.26, ""text"": ""And I remember it like yesterday\n""}, {""start"": 53.52, ""end"": 55.19, ""text"": ""Oh, you could say\n""}, {""start"": 55.62, ""end"": 60.08, ""text"": ""I've been holding on (holding on)\n\n""}, {""start"": 60.37, ""end"": 64.54, ""text"": ""And I waited all of my life\n""}, {""start"": 64.84, ""end"": 67.36, ""text"": ""For you to make it right\n""}, {""start"": 67.52, ""end"": 71.19, ""text"": ""But the time has come and gone\n""}, {""start"": 72.1, ""end"": 76.5, ""text"": ""And it's faded and lost all it's light\n""}, {""start"": 76.79, ""end"": 79.68, ""text"": ""A star that shined so bright\n""}, {""start"": 79.94, ""end"": 82.58, ""text"": ""Falls from the sky\n\n""}]"
+005_Color_Out_-_Falling_Star_003,5,Color_Out_-_Falling_Star,Colour Out,Falling Star,en,Rock,CC BY-NC-ND,audio/005_Color_Out_-_Falling_Star_003.safetensors,16000,75.0,105.0,"And it's faded and lost all it's light
+A star that shined so bright
+Falls from the sky
+
+Don't make a wish that won't come true
+And I learned that from you
+Such a long time ago (long time ago)
+When you left you said you had to find
+A better way of life
+This one just wouldn't do (just wouldn't do)",9,"[{""start"": 72.1, ""end"": 76.5, ""text"": ""And it's faded and lost all it's light\n""}, {""start"": 76.79, ""end"": 79.68, ""text"": ""A star that shined so bright\n""}, {""start"": 79.94, ""end"": 82.58, ""text"": ""Falls from the sky\n\n""}, {""start"": 84.14, ""end"": 87.92, ""text"": ""Don't make a wish that won't come true\n""}, {""start"": 88.57, ""end"": 91.3, ""text"": ""And I learned that from you\n""}, {""start"": 91.61, ""end"": 95.86, ""text"": ""Such a long time ago (long time ago)\n""}, {""start"": 95.99, ""end"": 100.23, ""text"": ""When you left you said you had to find\n""}, {""start"": 100.72, ""end"": 103.43, ""text"": ""A better way of life\n""}, {""start"": 103.64, ""end"": 107.8, ""text"": ""This one just wouldn't do (just wouldn't do)\n\n""}]"
+005_Color_Out_-_Falling_Star_004,5,Color_Out_-_Falling_Star,Colour Out,Falling Star,en,Rock,CC BY-NC-ND,audio/005_Color_Out_-_Falling_Star_004.safetensors,16000,100.0,130.0,"When you left you said you had to find
+A better way of life
+This one just wouldn't do (just wouldn't do)
+
+And I waited all of my life
+For you to take your time
+To find your place
+But I learned that this world still turns without you
+And you were just a phase and I learned without you
+Here I was happier alone",9,"[{""start"": 95.99, ""end"": 100.23, ""text"": ""When you left you said you had to find\n""}, {""start"": 100.72, ""end"": 103.43, ""text"": ""A better way of life\n""}, {""start"": 103.64, ""end"": 107.8, ""text"": ""This one just wouldn't do (just wouldn't do)\n\n""}, {""start"": 108.06, ""end"": 112.46, ""text"": ""And I waited all of my life\n""}, {""start"": 112.81, ""end"": 115.24, ""text"": ""For you to take your time\n""}, {""start"": 115.61, ""end"": 119.44, ""text"": ""To find your place\n""}, {""start"": 120.06, ""end"": 123.23, ""text"": ""But I learned that this world still turns without you\n""}, {""start"": 123.33, ""end"": 126.37, ""text"": ""And you were just a phase and I learned without you\n""}, {""start"": 126.52, ""end"": 130.33, ""text"": ""Here I was happier alone\n""}]"
+005_Color_Out_-_Falling_Star_005,5,Color_Out_-_Falling_Star,Colour Out,Falling Star,en,Rock,CC BY-NC-ND,audio/005_Color_Out_-_Falling_Star_005.safetensors,16000,125.0,155.0,"And you were just a phase and I learned without you
+Here I was happier alone
+Then I ever would've known",3,"[{""start"": 123.33, ""end"": 126.37, ""text"": ""And you were just a phase and I learned without you\n""}, {""start"": 126.52, ""end"": 130.33, ""text"": ""Here I was happier alone\n""}, {""start"": 130.63, ""end"": 133.78, ""text"": ""Then I ever would've known\n\n""}]"
+005_Color_Out_-_Falling_Star_006,5,Color_Out_-_Falling_Star,Colour Out,Falling Star,en,Rock,CC BY-NC-ND,audio/005_Color_Out_-_Falling_Star_006.safetensors,16000,150.0,180.0,"And so I waited (I waited)
+And so I waited (and I waited and I waited)
+
+And so I waited all of my life (all of my life)
+For you to take your time (for you to take your time)
+But the time has come and gone (and the time has come and gone)",5,"[{""start"": 156.07, ""end"": 160.97, ""text"": ""And so I waited (I waited)\n""}, {""start"": 162.18, ""end"": 168.17, ""text"": ""And so I waited (and I waited and I waited)\n\n""}, {""start"": 168.17, ""end"": 173.94, ""text"": ""And so I waited all of my life (all of my life)\n""}, {""start"": 172.79, ""end"": 176.86, ""text"": ""For you to take your time (for you to take your time)\n""}, {""start"": 175.45, ""end"": 183.39, ""text"": ""But the time has come and gone (and the time has come and gone)\n""}]"
+005_Color_Out_-_Falling_Star_007,5,Color_Out_-_Falling_Star,Colour Out,Falling Star,en,Rock,CC BY-NC-ND,audio/005_Color_Out_-_Falling_Star_007.safetensors,16000,175.0,205.0,"For you to take your time (for you to take your time)
+But the time has come and gone (and the time has come and gone)
+And it's faded and lost all its light
+A star that shined so bright
+Falls from the sky
+On this cold December night",6,"[{""start"": 172.79, ""end"": 176.86, ""text"": ""For you to take your time (for you to take your time)\n""}, {""start"": 175.45, ""end"": 183.39, ""text"": ""But the time has come and gone (and the time has come and gone)\n""}, {""start"": 180.06, ""end"": 184.42, ""text"": ""And it's faded and lost all its light\n""}, {""start"": 184.85, ""end"": 187.74, ""text"": ""A star that shined so bright\n""}, {""start"": 188.03, ""end"": 190.41, ""text"": ""Falls from the sky\n""}, {""start"": 190.7, ""end"": 194.92, ""text"": ""On this cold December night\n""}]"
+006_The_madpix_project_-_One_Way_Street_000,6,The.madpix.project_-_One_Way_Street,The.Madpix.Project,One Way Street,en,Electronic,CC BY-NC-SA,audio/006_The_madpix_project_-_One_Way_Street_000.safetensors,16000,0.0,30.0,"Tears are like diamonds in my eyes
+Blind me so now you're out of sight
+It's enough, it's too late to break this silence
+
+In a rose-coloured view of us",4,"[{""start"": 14.63, ""end"": 17.58, ""text"": ""Tears are like diamonds in my eyes\n""}, {""start"": 17.98, ""end"": 21.1, ""text"": ""Blind me so now you're out of sight\n""}, {""start"": 21.43, ""end"": 26.43, ""text"": ""It's enough, it's too late to break this silence\n\n""}, {""start"": 28.28, ""end"": 31.38, ""text"": ""In a rose-coloured view of us\n""}]"
+006_The_madpix_project_-_One_Way_Street_001,6,The.madpix.project_-_One_Way_Street,The.Madpix.Project,One Way Street,en,Electronic,CC BY-NC-SA,audio/006_The_madpix_project_-_One_Way_Street_001.safetensors,16000,25.0,55.0,"It's enough, it's too late to break this silence
+
+In a rose-coloured view of us
+I got lost, could I realize
+All your lies would be blades and knives
+To stab me inside
+
+Who will save you from this dark?
+Who will fix your selfish heart?
+
+A one way street, that's how you live
+Why do you always take and never give?",9,"[{""start"": 21.43, ""end"": 26.43, ""text"": ""It's enough, it's too late to break this silence\n\n""}, {""start"": 28.28, ""end"": 31.38, ""text"": ""In a rose-coloured view of us\n""}, {""start"": 31.72, ""end"": 34.79, ""text"": ""I got lost, could I realize\n""}, {""start"": 35.16, ""end"": 38.29, ""text"": ""All your lies would be blades and knives\n""}, {""start"": 38.67, ""end"": 40.33, ""text"": ""To stab me inside\n\n""}, {""start"": 40.76, ""end"": 44.04, ""text"": ""Who will save you from this dark?\n""}, {""start"": 44.16, ""end"": 47.23, ""text"": ""Who will fix your selfish heart?\n\n""}, {""start"": 47.4, ""end"": 50.51, ""text"": ""A one way street, that's how you live\n""}, {""start"": 50.75, ""end"": 54.3, ""text"": ""Why do you always take and never give?\n\n""}]"
+006_The_madpix_project_-_One_Way_Street_002,6,The.madpix.project_-_One_Way_Street,The.Madpix.Project,One Way Street,en,Electronic,CC BY-NC-SA,audio/006_The_madpix_project_-_One_Way_Street_002.safetensors,16000,50.0,80.0,"A one way street, that's how you live
+Why do you always take and never give?",2,"[{""start"": 47.4, ""end"": 50.51, ""text"": ""A one way street, that's how you live\n""}, {""start"": 50.75, ""end"": 54.3, ""text"": ""Why do you always take and never give?\n\n""}]"
+006_The_madpix_project_-_One_Way_Street_003,6,The.madpix.project_-_One_Way_Street,The.Madpix.Project,One Way Street,en,Electronic,CC BY-NC-SA,audio/006_The_madpix_project_-_One_Way_Street_003.safetensors,16000,75.0,105.0,"Wide awake, yeah, I've crossed the line
+I'm coming home
+I'm running back to real life
+Through the start
+Where I could breathe in freely, baby
+
+Can't you see we ran off time
+Chasin' happiness while you get what you need (get what you need)
+
+There's nothing left of us but bleeding blades and knives",8,"[{""start"": 83.14, ""end"": 86.15, ""text"": ""Wide awake, yeah, I've crossed the line\n""}, {""start"": 86.2, ""end"": 87.22, ""text"": ""I'm coming home\n""}, {""start"": 87.22, ""end"": 89.57, ""text"": ""I'm running back to real life\n""}, {""start"": 89.99, ""end"": 90.89, ""text"": ""Through the start\n""}, {""start"": 91.06, ""end"": 94.81, ""text"": ""Where I could breathe in freely, baby\n\n""}, {""start"": 95.75, ""end"": 97.74, ""text"": ""Can't you see we ran off time\n""}, {""start"": 97.95, ""end"": 104.42, ""text"": ""Chasin' happiness while you get what you need (get what you need)\n\n""}, {""start"": 102.83, ""end"": 106.32, ""text"": ""There's nothing left of us but bleeding blades and knives\n""}]"
+006_The_madpix_project_-_One_Way_Street_004,6,The.madpix.project_-_One_Way_Street,The.Madpix.Project,One Way Street,en,Electronic,CC BY-NC-SA,audio/006_The_madpix_project_-_One_Way_Street_004.safetensors,16000,100.0,130.0,"Chasin' happiness while you get what you need (get what you need)
+
+There's nothing left of us but bleeding blades and knives
+Tonight you'll know how it feels
+
+A one way street, that's how you live
+Why do you always take and never give?
+I'll walk away to help you see
+Our love is rolling down so easily
+A one way street",8,"[{""start"": 97.95, ""end"": 104.42, ""text"": ""Chasin' happiness while you get what you need (get what you need)\n\n""}, {""start"": 102.83, ""end"": 106.32, ""text"": ""There's nothing left of us but bleeding blades and knives\n""}, {""start"": 106.32, ""end"": 109.04, ""text"": ""Tonight you'll know how it feels\n\n""}, {""start"": 109.04, ""end"": 112.33, ""text"": ""A one way street, that's how you live\n""}, {""start"": 112.49, ""end"": 115.81, ""text"": ""Why do you always take and never give?\n""}, {""start"": 115.94, ""end"": 119.16, ""text"": ""I'll walk away to help you see\n""}, {""start"": 119.39, ""end"": 122.68, ""text"": ""Our love is rolling down so easily\n""}, {""start"": 122.84, ""end"": 124.83, ""text"": ""A one way street\n\n""}]"
+006_The_madpix_project_-_One_Way_Street_005,6,The.madpix.project_-_One_Way_Street,The.Madpix.Project,One Way Street,en,Electronic,CC BY-NC-SA,audio/006_The_madpix_project_-_One_Way_Street_005.safetensors,16000,125.0,155.0,(Oh-oh-oh),1,"[{""start"": 153.24, ""end"": 154.78, ""text"": ""(Oh-oh-oh)\n""}]"
+006_The_madpix_project_-_One_Way_Street_006,6,The.madpix.project_-_One_Way_Street,The.Madpix.Project,One Way Street,en,Electronic,CC BY-NC-SA,audio/006_The_madpix_project_-_One_Way_Street_006.safetensors,16000,150.0,180.0,"(Oh-oh-oh)
+A one way street (oh, you're a one way street)
+You never give (oh, you're a one way street)
+I'll walk away (oh, you're a one way street)
+So easily (oh, you're a one way street)",5,"[{""start"": 153.24, ""end"": 154.78, ""text"": ""(Oh-oh-oh)\n""}, {""start"": 155.18, ""end"": 158.82, ""text"": ""A one way street (oh, you're a one way street)\n""}, {""start"": 158.51, ""end"": 162.72, ""text"": ""You never give (oh, you're a one way street)\n""}, {""start"": 162.03, ""end"": 165.7, ""text"": ""I'll walk away (oh, you're a one way street)\n""}, {""start"": 165.34, ""end"": 169.61, ""text"": ""So easily (oh, you're a one way street)\n""}]"
+007_Wordsmith_-_The_Statement_000,7,Wordsmith_-_The_Statement,Wordsmith,The statement,en,Hip-Hop,CC BY-ND,audio/007_Wordsmith_-_The_Statement_000.safetensors,16000,0.0,30.0,"Live in a time of straight sin
+We got black sheep that don't fit in
+I'm like, ""Huh""
+Terrorists who wanna cut limbs
+Don't zoom in to my true lens
+These loose ends are too grim to just comprehend
+I'm like, ""Huh""
+Oh Lord, it's getting worse
+Cops out on that gang turf
+Rich folks don't share first",10,"[{""start"": 15.95, ""end"": 17.32, ""text"": ""Live in a time of straight sin\n""}, {""start"": 17.32, ""end"": 18.91, ""text"": ""We got black sheep that don't fit in\n""}, {""start"": 18.91, ""end"": 19.44, ""text"": ""I'm like, \""Huh\""\n""}, {""start"": 20.0, ""end"": 21.42, ""text"": ""Terrorists who wanna cut limbs\n""}, {""start"": 21.42, ""end"": 23.03, ""text"": ""Don't zoom in to my true lens\n""}, {""start"": 23.03, ""end"": 25.26, ""text"": ""These loose ends are too grim to just comprehend\n""}, {""start"": 25.26, ""end"": 25.75, ""text"": ""I'm like, \""Huh\""\n""}, {""start"": 26.39, ""end"": 27.78, ""text"": ""Oh Lord, it's getting worse\n""}, {""start"": 27.99, ""end"": 29.37, ""text"": ""Cops out on that gang turf\n""}, {""start"": 29.6, ""end"": 30.96, ""text"": ""Rich folks don't share first\n""}]"
+007_Wordsmith_-_The_Statement_001,7,Wordsmith_-_The_Statement,Wordsmith,The statement,en,Hip-Hop,CC BY-ND,audio/007_Wordsmith_-_The_Statement_001.safetensors,16000,25.0,55.0,"These loose ends are too grim to just comprehend
+I'm like, ""Huh""
+Oh Lord, it's getting worse
+Cops out on that gang turf
+Rich folks don't share first
+Got planned parents, don't need birth
+Got prayers out and don't see church
+Hands up and they shoot first
+Another young life in that black hearse
+I'm too hurt
+I'm like, ""Huh""
+
+Y'all better come my way
+Y'all better come my way, okay, and say
+Y'all better come my way
+I'ma make a statement day by day
+
+Y'all better come my way
+Y'all better come my way, okay, and say
+Y'all better come my way
+I'ma make a statement day by day
+
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up",22,"[{""start"": 23.03, ""end"": 25.26, ""text"": ""These loose ends are too grim to just comprehend\n""}, {""start"": 25.26, ""end"": 25.75, ""text"": ""I'm like, \""Huh\""\n""}, {""start"": 26.39, ""end"": 27.78, ""text"": ""Oh Lord, it's getting worse\n""}, {""start"": 27.99, ""end"": 29.37, ""text"": ""Cops out on that gang turf\n""}, {""start"": 29.6, ""end"": 30.96, ""text"": ""Rich folks don't share first\n""}, {""start"": 30.96, ""end"": 32.59, ""text"": ""Got planned parents, don't need birth\n""}, {""start"": 32.59, ""end"": 34.21, ""text"": ""Got prayers out and don't see church\n""}, {""start"": 34.4, ""end"": 35.74, ""text"": ""Hands up and they shoot first\n""}, {""start"": 35.74, ""end"": 37.4, ""text"": ""Another young life in that black hearse\n""}, {""start"": 37.4, ""end"": 38.07, ""text"": ""I'm too hurt\n""}, {""start"": 38.07, ""end"": 38.57, ""text"": ""I'm like, \""Huh\""\n\n""}, {""start"": 38.41, ""end"": 39.48, ""text"": ""Y'all better come my way\n""}, {""start"": 39.59, ""end"": 41.55, ""text"": ""Y'all better come my way, okay, and say\n""}, {""start"": 41.55, ""end"": 42.72, ""text"": ""Y'all better come my way\n""}, {""start"": 42.84, ""end"": 44.79, ""text"": ""I'ma make a statement day by day\n\n""}, {""start"": 44.79, ""end"": 45.84, ""text"": ""Y'all better come my way\n""}, {""start"": 45.99, ""end"": 48.02, ""text"": ""Y'all better come my way, okay, and say\n""}, {""start"": 48.02, ""end"": 49.06, ""text"": ""Y'all better come my way\n""}, {""start"": 49.25, ""end"": 51.2, ""text"": ""I'ma make a statement day by day\n\n""}, {""start"": 51.2, ""end"": 52.22, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 52.4, ""end"": 54.39, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 54.39, ""end"": 55.44, ""text"": ""Peace signs, peace signs up\n""}]"
+007_Wordsmith_-_The_Statement_002,7,Wordsmith_-_The_Statement,Wordsmith,The statement,en,Hip-Hop,CC BY-ND,audio/007_Wordsmith_-_The_Statement_002.safetensors,16000,50.0,80.0,"I'ma make a statement day by day
+
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+
+Live in a time of true greed
+We got kids here who can't write and read
+I'm like, ""Huh""
+Disgust for that mistrust
+Say one word and you're handcuffed
+Don't call bluff and you'll get struck
+And you're in court
+Like, ""Huh""
+Live life with no limits
+My way, no gimmicks",19,"[{""start"": 49.25, ""end"": 51.2, ""text"": ""I'ma make a statement day by day\n\n""}, {""start"": 51.2, ""end"": 52.22, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 52.4, ""end"": 54.39, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 54.39, ""end"": 55.44, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 55.6, ""end"": 57.59, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 57.59, ""end"": 58.63, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 58.82, ""end"": 60.81, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 60.81, ""end"": 61.85, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 61.98, ""end"": 64.57, ""text"": ""Put 'em in the air, then go rise up (yeah)\n\n""}, {""start"": 67.11, ""end"": 68.52, ""text"": ""Live in a time of true greed\n""}, {""start"": 68.52, ""end"": 70.1, ""text"": ""We got kids here who can't write and read\n""}, {""start"": 70.1, ""end"": 70.64, ""text"": ""I'm like, \""Huh\""\n""}, {""start"": 71.18, ""end"": 72.6, ""text"": ""Disgust for that mistrust\n""}, {""start"": 72.6, ""end"": 74.17, ""text"": ""Say one word and you're handcuffed\n""}, {""start"": 74.17, ""end"": 75.68, ""text"": ""Don't call bluff and you'll get struck\n""}, {""start"": 75.68, ""end"": 76.6, ""text"": ""And you're in court\n""}, {""start"": 76.6, ""end"": 76.98, ""text"": ""Like, \""Huh\""\n""}, {""start"": 77.61, ""end"": 78.85, ""text"": ""Live life with no limits\n""}, {""start"": 79.21, ""end"": 80.47, ""text"": ""My way, no gimmicks\n""}]"
+007_Wordsmith_-_The_Statement_003,7,Wordsmith_-_The_Statement,Wordsmith,The statement,en,Hip-Hop,CC BY-ND,audio/007_Wordsmith_-_The_Statement_003.safetensors,16000,75.0,105.0,"Don't call bluff and you'll get struck
+And you're in court
+Like, ""Huh""
+Live life with no limits
+My way, no gimmicks
+Pro league, no scrimmage
+Crunch time and I finish
+I'm that superstar, no blemish
+I just own this, no tenant
+You that background, no sentence
+I'm the statement, good riddance
+
+Y'all better come my way
+Y'all better come my way, okay, and say
+Y'all better come my way
+I'ma make a statement day by day
+
+Y'all better come my way
+Y'all better come my way, okay, and say
+Y'all better come my way
+I'ma make a statement day by day
+
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)",21,"[{""start"": 74.17, ""end"": 75.68, ""text"": ""Don't call bluff and you'll get struck\n""}, {""start"": 75.68, ""end"": 76.6, ""text"": ""And you're in court\n""}, {""start"": 76.6, ""end"": 76.98, ""text"": ""Like, \""Huh\""\n""}, {""start"": 77.61, ""end"": 78.85, ""text"": ""Live life with no limits\n""}, {""start"": 79.21, ""end"": 80.47, ""text"": ""My way, no gimmicks\n""}, {""start"": 80.79, ""end"": 82.11, ""text"": ""Pro league, no scrimmage\n""}, {""start"": 82.39, ""end"": 83.66, ""text"": ""Crunch time and I finish\n""}, {""start"": 83.66, ""end"": 85.27, ""text"": ""I'm that superstar, no blemish\n""}, {""start"": 85.27, ""end"": 86.73, ""text"": ""I just own this, no tenant\n""}, {""start"": 86.81, ""end"": 88.41, ""text"": ""You that background, no sentence\n""}, {""start"": 88.41, ""end"": 89.84, ""text"": ""I'm the statement, good riddance\n\n""}, {""start"": 89.73, ""end"": 90.66, ""text"": ""Y'all better come my way\n""}, {""start"": 90.84, ""end"": 92.81, ""text"": ""Y'all better come my way, okay, and say\n""}, {""start"": 92.81, ""end"": 93.86, ""text"": ""Y'all better come my way\n""}, {""start"": 93.99, ""end"": 96.0, ""text"": ""I'ma make a statement day by day\n\n""}, {""start"": 96.0, ""end"": 97.03, ""text"": ""Y'all better come my way\n""}, {""start"": 97.23, ""end"": 99.21, ""text"": ""Y'all better come my way, okay, and say\n""}, {""start"": 99.21, ""end"": 100.23, ""text"": ""Y'all better come my way\n""}, {""start"": 100.44, ""end"": 102.4, ""text"": ""I'ma make a statement day by day\n\n""}, {""start"": 102.4, ""end"": 103.41, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 103.61, ""end"": 105.58, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}]"
+007_Wordsmith_-_The_Statement_004,7,Wordsmith_-_The_Statement,Wordsmith,The statement,en,Hip-Hop,CC BY-ND,audio/007_Wordsmith_-_The_Statement_004.safetensors,16000,100.0,130.0,"Y'all better come my way
+I'ma make a statement day by day
+
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+
+Stand up, rise up
+Peace signs up, now wassup? (Let's go!)
+Stand up, rise up
+Peace signs up, now wassup? (Let's go!)
+Stand up, rise up
+Peace signs up, now wassup? (Let's go!)
+
+Live in a time of lost hope
+We got no ropes for that down slope",18,"[{""start"": 99.21, ""end"": 100.23, ""text"": ""Y'all better come my way\n""}, {""start"": 100.44, ""end"": 102.4, ""text"": ""I'ma make a statement day by day\n\n""}, {""start"": 102.4, ""end"": 103.41, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 103.61, ""end"": 105.58, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 105.58, ""end"": 106.65, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 106.84, ""end"": 108.77, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 108.77, ""end"": 109.85, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 110.01, ""end"": 112.0, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 112.0, ""end"": 113.06, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 113.18, ""end"": 115.72, ""text"": ""Put 'em in the air, then go rise up (yeah)\n\n""}, {""start"": 118.39, ""end"": 119.72, ""text"": ""Stand up, rise up\n""}, {""start"": 119.98, ""end"": 121.87, ""text"": ""Peace signs up, now wassup? (Let's go!)\n""}, {""start"": 121.52, ""end"": 122.98, ""text"": ""Stand up, rise up\n""}, {""start"": 123.16, ""end"": 125.1, ""text"": ""Peace signs up, now wassup? (Let's go!)\n""}, {""start"": 124.73, ""end"": 126.16, ""text"": ""Stand up, rise up\n""}, {""start"": 126.37, ""end"": 128.39, ""text"": ""Peace signs up, now wassup? (Let's go!)\n\n""}, {""start"": 128.04, ""end"": 129.3, ""text"": ""Live in a time of lost hope\n""}, {""start"": 129.3, ""end"": 130.91, ""text"": ""We got no ropes for that down slope\n""}]"
+007_Wordsmith_-_The_Statement_005,7,Wordsmith_-_The_Statement,Wordsmith,The statement,en,Hip-Hop,CC BY-ND,audio/007_Wordsmith_-_The_Statement_005.safetensors,16000,125.0,155.0,"Peace signs up, now wassup? (Let's go!)
+Stand up, rise up
+Peace signs up, now wassup? (Let's go!)
+
+Live in a time of lost hope
+We got no ropes for that down slope
+We got many with plenty that say nope
+We got refugees on broke boats
+I'm like, ""Huh""
+Real life with no TV
+Millionaires stay greedy
+No love and there's no grub
+We got the homeless saying, ""Feed me""
+
+Y'all better come my way
+Y'all better come my way, okay, and say
+Y'all better come my way
+I'ma make a statement day by day
+
+Y'all better come my way
+Y'all better come my way, okay, and say
+Y'all better come my way
+I'ma make a statement day by day
+
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)",22,"[{""start"": 123.16, ""end"": 125.1, ""text"": ""Peace signs up, now wassup? (Let's go!)\n""}, {""start"": 124.73, ""end"": 126.16, ""text"": ""Stand up, rise up\n""}, {""start"": 126.37, ""end"": 128.39, ""text"": ""Peace signs up, now wassup? (Let's go!)\n\n""}, {""start"": 128.04, ""end"": 129.3, ""text"": ""Live in a time of lost hope\n""}, {""start"": 129.3, ""end"": 130.91, ""text"": ""We got no ropes for that down slope\n""}, {""start"": 130.91, ""end"": 132.43, ""text"": ""We got many with plenty that say nope\n""}, {""start"": 132.52, ""end"": 134.13, ""text"": ""We got refugees on broke boats\n""}, {""start"": 134.13, ""end"": 134.57, ""text"": ""I'm like, \""Huh\""\n""}, {""start"": 135.17, ""end"": 136.41, ""text"": ""Real life with no TV\n""}, {""start"": 136.76, ""end"": 138.18, ""text"": ""Millionaires stay greedy\n""}, {""start"": 138.32, ""end"": 139.68, ""text"": ""No love and there's no grub\n""}, {""start"": 139.68, ""end"": 141.27, ""text"": ""We got the homeless saying, \""Feed me\""\n\n""}, {""start"": 140.91, ""end"": 141.84, ""text"": ""Y'all better come my way\n""}, {""start"": 142.02, ""end"": 144.04, ""text"": ""Y'all better come my way, okay, and say\n""}, {""start"": 144.04, ""end"": 145.06, ""text"": ""Y'all better come my way\n""}, {""start"": 145.21, ""end"": 147.18, ""text"": ""I'ma make a statement day by day\n\n""}, {""start"": 147.18, ""end"": 148.23, ""text"": ""Y'all better come my way\n""}, {""start"": 148.43, ""end"": 150.43, ""text"": ""Y'all better come my way, okay, and say\n""}, {""start"": 150.43, ""end"": 151.44, ""text"": ""Y'all better come my way\n""}, {""start"": 151.62, ""end"": 153.6, ""text"": ""I'ma make a statement day by day\n\n""}, {""start"": 153.6, ""end"": 154.65, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 154.82, ""end"": 156.78, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}]"
+007_Wordsmith_-_The_Statement_006,7,Wordsmith_-_The_Statement,Wordsmith,The statement,en,Hip-Hop,CC BY-ND,audio/007_Wordsmith_-_The_Statement_006.safetensors,16000,150.0,180.0,"Y'all better come my way, okay, and say
+Y'all better come my way
+I'ma make a statement day by day
+
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)
+Peace signs, peace signs up
+Put 'em in the air, then go rise up (yeah)",11,"[{""start"": 148.43, ""end"": 150.43, ""text"": ""Y'all better come my way, okay, and say\n""}, {""start"": 150.43, ""end"": 151.44, ""text"": ""Y'all better come my way\n""}, {""start"": 151.62, ""end"": 153.6, ""text"": ""I'ma make a statement day by day\n\n""}, {""start"": 153.6, ""end"": 154.65, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 154.82, ""end"": 156.78, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 156.78, ""end"": 157.84, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 158.0, ""end"": 160.0, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 160.0, ""end"": 161.02, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 161.19, ""end"": 163.19, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}, {""start"": 163.19, ""end"": 164.26, ""text"": ""Peace signs, peace signs up\n""}, {""start"": 164.42, ""end"": 166.7, ""text"": ""Put 'em in the air, then go rise up (yeah)\n""}]"
+008_JASON_MILLER_-_CROWD_PLEASER_000,8,JASON_MILLER_-_CROWD_PLEASER,Jason Miller,Crowdpleaser,en,Hip-Hop,CC BY-NC-SA,audio/008_JASON_MILLER_-_CROWD_PLEASER_000.safetensors,16000,0.0,30.0,"People gon' hate, let 'em do it (ah)
+Shine like it ain't nothin' to it (that's right)
+Damn, you a major influence (oh)
+Skate like there ain't nothin' doin'
+Live life, don't say nothin' to 'em
+
+People gon' hate, let 'em do it (ah)",6,"[{""start"": 20.02, ""end"": 21.98, ""text"": ""People gon' hate, let 'em do it (ah)\n""}, {""start"": 21.9, ""end"": 23.82, ""text"": ""Shine like it ain't nothin' to it (that's right)\n""}, {""start"": 23.74, ""end"": 25.58, ""text"": ""Damn, you a major influence (oh)\n""}, {""start"": 25.44, ""end"": 27.03, ""text"": ""Skate like there ain't nothin' doin'\n""}, {""start"": 27.03, ""end"": 28.86, ""text"": ""Live life, don't say nothin' to 'em\n\n""}, {""start"": 29.61, ""end"": 31.57, ""text"": ""People gon' hate, let 'em do it (ah)\n""}]"
+008_JASON_MILLER_-_CROWD_PLEASER_001,8,JASON_MILLER_-_CROWD_PLEASER,Jason Miller,Crowdpleaser,en,Hip-Hop,CC BY-NC-SA,audio/008_JASON_MILLER_-_CROWD_PLEASER_001.safetensors,16000,25.0,55.0,"Damn, you a major influence (oh)
+Skate like there ain't nothin' doin'
+Live life, don't say nothin' to 'em
+
+People gon' hate, let 'em do it (ah)
+Shine like it ain't nothin' to it (that's right)
+Damn, you a major influence (oh)
+Skate like there ain't nothin' doin'
+Live life, don't say nothin' to 'em
+
+People tellin' lies on me
+Feelin' like Pac, all eyes on me
+What my next rhyme gon' be
+Dull motherfuckers never ever gon' shine off me?
+Wait for it, wait for it, wait for it
+Don't worry, my haters is gon' pay for it
+Chase dreams but dumb niggas that chase whores",15,"[{""start"": 23.74, ""end"": 25.58, ""text"": ""Damn, you a major influence (oh)\n""}, {""start"": 25.44, ""end"": 27.03, ""text"": ""Skate like there ain't nothin' doin'\n""}, {""start"": 27.03, ""end"": 28.86, ""text"": ""Live life, don't say nothin' to 'em\n\n""}, {""start"": 29.61, ""end"": 31.57, ""text"": ""People gon' hate, let 'em do it (ah)\n""}, {""start"": 31.42, ""end"": 32.99, ""text"": ""Shine like it ain't nothin' to it (that's right)\n""}, {""start"": 33.37, ""end"": 35.01, ""text"": ""Damn, you a major influence (oh)\n""}, {""start"": 35.04, ""end"": 36.64, ""text"": ""Skate like there ain't nothin' doin'\n""}, {""start"": 36.64, ""end"": 38.59, ""text"": ""Live life, don't say nothin' to 'em\n\n""}, {""start"": 39.26, ""end"": 40.86, ""text"": ""People tellin' lies on me\n""}, {""start"": 41.08, ""end"": 43.11, ""text"": ""Feelin' like Pac, all eyes on me\n""}, {""start"": 43.46, ""end"": 44.98, ""text"": ""What my next rhyme gon' be\n""}, {""start"": 45.29, ""end"": 47.97, ""text"": ""Dull motherfuckers never ever gon' shine off me?\n""}, {""start"": 48.62, ""end"": 50.84, ""text"": ""Wait for it, wait for it, wait for it\n""}, {""start"": 51.03, ""end"": 53.25, ""text"": ""Don't worry, my haters is gon' pay for it\n""}, {""start"": 53.37, ""end"": 55.59, ""text"": ""Chase dreams but dumb niggas that chase whores\n""}]"
+008_JASON_MILLER_-_CROWD_PLEASER_002,8,JASON_MILLER_-_CROWD_PLEASER,Jason Miller,Crowdpleaser,en,Hip-Hop,CC BY-NC-SA,audio/008_JASON_MILLER_-_CROWD_PLEASER_002.safetensors,16000,50.0,80.0,"Wait for it, wait for it, wait for it
+Don't worry, my haters is gon' pay for it
+Chase dreams but dumb niggas that chase whores
+Overseas on a great tour, or maybe I'm just dreamin'
+It beats bein' with demons, all niggas are schemin'
+At least I'm thinkin' of an achievement
+People talk shit for four seasons for no reason
+People dog Lebron 'til Lebron show up
+When he steps on the paint, then their guards go up
+Scores go up, all the applause go up
+And everybody in the whole damn court goes nuts
+
+People gon' hate, let 'em do it (ah)
+Shine like it ain't nothin' to it (that's right)",13,"[{""start"": 48.62, ""end"": 50.84, ""text"": ""Wait for it, wait for it, wait for it\n""}, {""start"": 51.03, ""end"": 53.25, ""text"": ""Don't worry, my haters is gon' pay for it\n""}, {""start"": 53.37, ""end"": 55.59, ""text"": ""Chase dreams but dumb niggas that chase whores\n""}, {""start"": 55.88, ""end"": 59.57, ""text"": ""Overseas on a great tour, or maybe I'm just dreamin'\n""}, {""start"": 60.01, ""end"": 62.54, ""text"": ""It beats bein' with demons, all niggas are schemin'\n""}, {""start"": 62.54, ""end"": 64.28, ""text"": ""At least I'm thinkin' of an achievement\n""}, {""start"": 64.47, ""end"": 67.07, ""text"": ""People talk shit for four seasons for no reason\n""}, {""start"": 67.45, ""end"": 69.41, ""text"": ""People dog Lebron 'til Lebron show up\n""}, {""start"": 69.83, ""end"": 71.87, ""text"": ""When he steps on the paint, then their guards go up\n""}, {""start"": 71.96, ""end"": 74.27, ""text"": ""Scores go up, all the applause go up\n""}, {""start"": 74.35, ""end"": 77.34, ""text"": ""And everybody in the whole damn court goes nuts\n\n""}, {""start"": 77.65, ""end"": 79.55, ""text"": ""People gon' hate, let 'em do it (ah)\n""}, {""start"": 79.46, ""end"": 81.46, ""text"": ""Shine like it ain't nothin' to it (that's right)\n""}]"
+008_JASON_MILLER_-_CROWD_PLEASER_003,8,JASON_MILLER_-_CROWD_PLEASER,Jason Miller,Crowdpleaser,en,Hip-Hop,CC BY-NC-SA,audio/008_JASON_MILLER_-_CROWD_PLEASER_003.safetensors,16000,75.0,105.0,"And everybody in the whole damn court goes nuts
+
+People gon' hate, let 'em do it (ah)
+Shine like it ain't nothin' to it (that's right)
+Damn, you a major influence (oh)
+Skate like there ain't nothin' doin'
+Live life, don't say nothin' to 'em
+
+People gon' hate, let 'em do it (ah)
+Shine like it ain't nothin' to it (that's right)
+Damn, you a major influence (oh)
+Skate like there ain't nothin' doin'
+Live life, don't say nothin' to 'em
+
+Spectators, sideliners
+Spendin' days comin' up with sly comments
+That's psychotic, why tarnish a fly product?
+Why be mad just 'cause I got it? Hey",15,"[{""start"": 74.35, ""end"": 77.34, ""text"": ""And everybody in the whole damn court goes nuts\n\n""}, {""start"": 77.65, ""end"": 79.55, ""text"": ""People gon' hate, let 'em do it (ah)\n""}, {""start"": 79.46, ""end"": 81.46, ""text"": ""Shine like it ain't nothin' to it (that's right)\n""}, {""start"": 81.38, ""end"": 82.98, ""text"": ""Damn, you a major influence (oh)\n""}, {""start"": 83.01, ""end"": 84.67, ""text"": ""Skate like there ain't nothin' doin'\n""}, {""start"": 84.67, ""end"": 86.39, ""text"": ""Live life, don't say nothin' to 'em\n\n""}, {""start"": 87.22, ""end"": 89.23, ""text"": ""People gon' hate, let 'em do it (ah)\n""}, {""start"": 89.0, ""end"": 91.01, ""text"": ""Shine like it ain't nothin' to it (that's right)\n""}, {""start"": 90.92, ""end"": 92.61, ""text"": ""Damn, you a major influence (oh)\n""}, {""start"": 92.64, ""end"": 94.22, ""text"": ""Skate like there ain't nothin' doin'\n""}, {""start"": 94.22, ""end"": 96.02, ""text"": ""Live life, don't say nothin' to 'em\n\n""}, {""start"": 96.49, ""end"": 98.46, ""text"": ""Spectators, sideliners\n""}, {""start"": 98.99, ""end"": 100.99, ""text"": ""Spendin' days comin' up with sly comments\n""}, {""start"": 100.99, ""end"": 103.63, ""text"": ""That's psychotic, why tarnish a fly product?\n""}, {""start"": 103.85, ""end"": 105.85, ""text"": ""Why be mad just 'cause I got it? Hey\n""}]"
+008_JASON_MILLER_-_CROWD_PLEASER_004,8,JASON_MILLER_-_CROWD_PLEASER,Jason Miller,Crowdpleaser,en,Hip-Hop,CC BY-NC-SA,audio/008_JASON_MILLER_-_CROWD_PLEASER_004.safetensors,16000,100.0,130.0,"Spendin' days comin' up with sly comments
+That's psychotic, why tarnish a fly product?
+Why be mad just 'cause I got it? Hey
+I may never know, wave to the haters
+That put me on the pedestal
+Talk smack, but they really know I'm incredible
+Unforgettable, young blue eyes, the new guy is on schedule
+Man behind bars and that's minus the federal
+Stone giant, what the hell could some pebbles do
+While you revel in drama, I'm buildin' revenue
+Tell 'em you'll get 'em tomorrow, there ain't no stressin' you
+Life goes on, life goes on
+You the shit even before those lights went on
+They gon' trash you even if they like your song",14,"[{""start"": 98.99, ""end"": 100.99, ""text"": ""Spendin' days comin' up with sly comments\n""}, {""start"": 100.99, ""end"": 103.63, ""text"": ""That's psychotic, why tarnish a fly product?\n""}, {""start"": 103.85, ""end"": 105.85, ""text"": ""Why be mad just 'cause I got it? Hey\n""}, {""start"": 106.18, ""end"": 108.18, ""text"": ""I may never know, wave to the haters\n""}, {""start"": 108.09, ""end"": 109.42, ""text"": ""That put me on the pedestal\n""}, {""start"": 109.46, ""end"": 111.79, ""text"": ""Talk smack, but they really know I'm incredible\n""}, {""start"": 112.15, ""end"": 115.41, ""text"": ""Unforgettable, young blue eyes, the new guy is on schedule\n""}, {""start"": 115.46, ""end"": 117.73, ""text"": ""Man behind bars and that's minus the federal\n""}, {""start"": 117.88, ""end"": 120.17, ""text"": ""Stone giant, what the hell could some pebbles do\n""}, {""start"": 120.53, ""end"": 122.57, ""text"": ""While you revel in drama, I'm buildin' revenue\n""}, {""start"": 122.79, ""end"": 125.08, ""text"": ""Tell 'em you'll get 'em tomorrow, there ain't no stressin' you\n""}, {""start"": 125.36, ""end"": 127.06, ""text"": ""Life goes on, life goes on\n""}, {""start"": 127.24, ""end"": 129.43, ""text"": ""You the shit even before those lights went on\n""}, {""start"": 129.57, ""end"": 131.87, ""text"": ""They gon' trash you even if they like your song\n""}]"
+008_JASON_MILLER_-_CROWD_PLEASER_005,8,JASON_MILLER_-_CROWD_PLEASER,Jason Miller,Crowdpleaser,en,Hip-Hop,CC BY-NC-SA,audio/008_JASON_MILLER_-_CROWD_PLEASER_005.safetensors,16000,125.0,155.0,"Tell 'em you'll get 'em tomorrow, there ain't no stressin' you
+Life goes on, life goes on
+You the shit even before those lights went on
+They gon' trash you even if they like your song
+People always gon' judge homie right or wrong
+
+People gon' hate, let 'em do it
+Shine like it ain't nothin' to it
+Damn, you're a major influence
+Skate like there ain't nothin' doin'
+Live life, don't say nothin' to 'em
+
+People gon' hate, let 'em do it
+Shine like it ain't nothin' to it
+Damn, you're a major influence
+Skate like there ain't nothin' doin'
+Live life, don't say nothin' to 'em
+
+We don't give a damn what you did",16,"[{""start"": 122.79, ""end"": 125.08, ""text"": ""Tell 'em you'll get 'em tomorrow, there ain't no stressin' you\n""}, {""start"": 125.36, ""end"": 127.06, ""text"": ""Life goes on, life goes on\n""}, {""start"": 127.24, ""end"": 129.43, ""text"": ""You the shit even before those lights went on\n""}, {""start"": 129.57, ""end"": 131.87, ""text"": ""They gon' trash you even if they like your song\n""}, {""start"": 132.06, ""end"": 134.34, ""text"": ""People always gon' judge homie right or wrong\n\n""}, {""start"": 135.28, ""end"": 136.84, ""text"": ""People gon' hate, let 'em do it\n""}, {""start"": 137.08, ""end"": 138.61, ""text"": ""Shine like it ain't nothin' to it\n""}, {""start"": 138.99, ""end"": 140.52, ""text"": ""Damn, you're a major influence\n""}, {""start"": 140.69, ""end"": 142.33, ""text"": ""Skate like there ain't nothin' doin'\n""}, {""start"": 142.33, ""end"": 143.99, ""text"": ""Live life, don't say nothin' to 'em\n\n""}, {""start"": 144.87, ""end"": 146.36, ""text"": ""People gon' hate, let 'em do it\n""}, {""start"": 146.58, ""end"": 148.35, ""text"": ""Shine like it ain't nothin' to it\n""}, {""start"": 148.48, ""end"": 150.05, ""text"": ""Damn, you're a major influence\n""}, {""start"": 150.21, ""end"": 151.82, ""text"": ""Skate like there ain't nothin' doin'\n""}, {""start"": 151.82, ""end"": 153.59, ""text"": ""Live life, don't say nothin' to 'em\n\n""}, {""start"": 154.51, ""end"": 155.98, ""text"": ""We don't give a damn what you did\n""}]"
+008_JASON_MILLER_-_CROWD_PLEASER_006,8,JASON_MILLER_-_CROWD_PLEASER,Jason Miller,Crowdpleaser,en,Hip-Hop,CC BY-NC-SA,audio/008_JASON_MILLER_-_CROWD_PLEASER_006.safetensors,16000,150.0,180.0,"Damn, you're a major influence
+Skate like there ain't nothin' doin'
+Live life, don't say nothin' to 'em
+
+We don't give a damn what you did
+We don't give a damn who are
+Homie, you ain't down with the team
+We don't give a damn what you think
+We don't give a damn what you thought (thought, thought)
+
+We don't give a damn what you did
+We don't give a damn who are
+Homie, you ain't down with the team
+We don't give a damn what you think
+We don't give a damn what you thought (thought, thought)",13,"[{""start"": 148.48, ""end"": 150.05, ""text"": ""Damn, you're a major influence\n""}, {""start"": 150.21, ""end"": 151.82, ""text"": ""Skate like there ain't nothin' doin'\n""}, {""start"": 151.82, ""end"": 153.59, ""text"": ""Live life, don't say nothin' to 'em\n\n""}, {""start"": 154.51, ""end"": 155.98, ""text"": ""We don't give a damn what you did\n""}, {""start"": 156.3, ""end"": 157.7, ""text"": ""We don't give a damn who are\n""}, {""start"": 158.01, ""end"": 159.57, ""text"": ""Homie, you ain't down with the team\n""}, {""start"": 159.87, ""end"": 161.38, ""text"": ""We don't give a damn what you think\n""}, {""start"": 161.65, ""end"": 163.71, ""text"": ""We don't give a damn what you thought (thought, thought)\n\n""}, {""start"": 164.06, ""end"": 165.6, ""text"": ""We don't give a damn what you did\n""}, {""start"": 165.94, ""end"": 167.33, ""text"": ""We don't give a damn who are\n""}, {""start"": 167.69, ""end"": 169.15, ""text"": ""Homie, you ain't down with the team\n""}, {""start"": 169.5, ""end"": 170.9, ""text"": ""We don't give a damn what you think\n""}, {""start"": 171.28, ""end"": 173.41, ""text"": ""We don't give a damn what you thought (thought, thought)\n""}]"
+009_Lower_Loveday_-_Is_It_Right_000,9,Lower_Loveday_-_Is_It_Right_,Lower Loveday,Is It Right?,en,Indie,CC BY-SA,audio/009_Lower_Loveday_-_Is_It_Right_000.safetensors,16000,0.0,30.0,"Late nights staying up, messaging you",1,"[{""start"": 29.78, ""end"": 35.35, ""text"": ""Late nights staying up, messaging you\n""}]"
+009_Lower_Loveday_-_Is_It_Right_001,9,Lower_Loveday_-_Is_It_Right_,Lower Loveday,Is It Right?,en,Indie,CC BY-SA,audio/009_Lower_Loveday_-_Is_It_Right_001.safetensors,16000,25.0,55.0,"Late nights staying up, messaging you
+Can I express what I'm feeling for you without revealing truths?
+
+I've been thinking about you lately (lately)
+That's a massive understatement, baby
+I can't stop thinking about you all day and all night",5,"[{""start"": 29.78, ""end"": 35.35, ""text"": ""Late nights staying up, messaging you\n""}, {""start"": 36.82, ""end"": 43.15, ""text"": ""Can I express what I'm feeling for you without revealing truths?\n\n""}, {""start"": 43.31, ""end"": 46.51, ""text"": ""I've been thinking about you lately (lately)\n""}, {""start"": 46.85, ""end"": 49.94, ""text"": ""That's a massive understatement, baby\n""}, {""start"": 50.37, ""end"": 54.14, ""text"": ""I can't stop thinking about you all day and all night\n""}]"
+009_Lower_Loveday_-_Is_It_Right_002,9,Lower_Loveday_-_Is_It_Right_,Lower Loveday,Is It Right?,en,Indie,CC BY-SA,audio/009_Lower_Loveday_-_Is_It_Right_002.safetensors,16000,50.0,80.0,"I can't stop thinking about you all day and all night
+Oh, but is it right?
+
+Finally figured it out, I got my head around it
+Although I know I've got to get myself out of this habit
+Of falling for someone who's out of reach, it's unrealistic
+My dream won't become a reality, but was it meant to be?",6,"[{""start"": 50.37, ""end"": 54.14, ""text"": ""I can't stop thinking about you all day and all night\n""}, {""start"": 55.11, ""end"": 56.55, ""text"": ""Oh, but is it right?\n\n""}, {""start"": 58.24, ""end"": 64.13, ""text"": ""Finally figured it out, I got my head around it\n""}, {""start"": 65.35, ""end"": 71.29, ""text"": ""Although I know I've got to get myself out of this habit\n""}, {""start"": 72.76, ""end"": 78.29, ""text"": ""Of falling for someone who's out of reach, it's unrealistic\n""}, {""start"": 79.55, ""end"": 85.19, ""text"": ""My dream won't become a reality, but was it meant to be?\n\n""}]"
+009_Lower_Loveday_-_Is_It_Right_003,9,Lower_Loveday_-_Is_It_Right_,Lower Loveday,Is It Right?,en,Indie,CC BY-SA,audio/009_Lower_Loveday_-_Is_It_Right_003.safetensors,16000,75.0,105.0,"Of falling for someone who's out of reach, it's unrealistic
+My dream won't become a reality, but was it meant to be?
+
+I've been thinking about you lately (lately)
+That's a massive understatement, baby
+'Cause I'm thinking about you all day and all night
+Oh, but is it right?
+
+I don't know but I, I know how it feels to me",7,"[{""start"": 72.76, ""end"": 78.29, ""text"": ""Of falling for someone who's out of reach, it's unrealistic\n""}, {""start"": 79.55, ""end"": 85.19, ""text"": ""My dream won't become a reality, but was it meant to be?\n\n""}, {""start"": 86.0, ""end"": 89.14, ""text"": ""I've been thinking about you lately (lately)\n""}, {""start"": 89.46, ""end"": 92.72, ""text"": ""That's a massive understatement, baby\n""}, {""start"": 93.05, ""end"": 96.9, ""text"": ""'Cause I'm thinking about you all day and all night\n""}, {""start"": 97.74, ""end"": 99.46, ""text"": ""Oh, but is it right?\n\n""}, {""start"": 101.13, ""end"": 106.93, ""text"": ""I don't know but I, I know how it feels to me\n""}]"
+009_Lower_Loveday_-_Is_It_Right_004,9,Lower_Loveday_-_Is_It_Right_,Lower Loveday,Is It Right?,en,Indie,CC BY-SA,audio/009_Lower_Loveday_-_Is_It_Right_004.safetensors,16000,100.0,130.0,"I don't know but I, I know how it feels to me
+Maybe you're just playing games, a game I don't wanna play
+I don't know but I, I know how it feels to me
+Maybe you're just playing games, a game I don't wanna play",4,"[{""start"": 101.13, ""end"": 106.93, ""text"": ""I don't know but I, I know how it feels to me\n""}, {""start"": 107.62, ""end"": 113.46, ""text"": ""Maybe you're just playing games, a game I don't wanna play\n""}, {""start"": 114.67, ""end"": 121.17, ""text"": ""I don't know but I, I know how it feels to me\n""}, {""start"": 121.92, ""end"": 128.28, ""text"": ""Maybe you're just playing games, a game I don't wanna play\n\n""}]"
+009_Lower_Loveday_-_Is_It_Right_005,9,Lower_Loveday_-_Is_It_Right_,Lower Loveday,Is It Right?,en,Indie,CC BY-SA,audio/009_Lower_Loveday_-_Is_It_Right_005.safetensors,16000,125.0,155.0,"Maybe you're just playing games, a game I don't wanna play
+
+I've been thinking about you lately (lately)
+That's a massive understatement, baby
+'Cause I'm thinking about you all day and all night
+Oh, but is it right?",5,"[{""start"": 121.92, ""end"": 128.28, ""text"": ""Maybe you're just playing games, a game I don't wanna play\n\n""}, {""start"": 142.87, ""end"": 146.02, ""text"": ""I've been thinking about you lately (lately)\n""}, {""start"": 146.35, ""end"": 149.63, ""text"": ""That's a massive understatement, baby\n""}, {""start"": 149.96, ""end"": 153.79, ""text"": ""'Cause I'm thinking about you all day and all night\n""}, {""start"": 154.44, ""end"": 156.32, ""text"": ""Oh, but is it right?\n\n""}]"
+009_Lower_Loveday_-_Is_It_Right_006,9,Lower_Loveday_-_Is_It_Right_,Lower Loveday,Is It Right?,en,Indie,CC BY-SA,audio/009_Lower_Loveday_-_Is_It_Right_006.safetensors,16000,150.0,180.0,"'Cause I'm thinking about you all day and all night
+Oh, but is it right?
+
+I've been thinking about you lately (lately)
+That's a massive understatement, baby
+'Cause I'm thinking about you all day and all night
+Oh, but is it right?",6,"[{""start"": 149.96, ""end"": 153.79, ""text"": ""'Cause I'm thinking about you all day and all night\n""}, {""start"": 154.44, ""end"": 156.32, ""text"": ""Oh, but is it right?\n\n""}, {""start"": 157.09, ""end"": 160.2, ""text"": ""I've been thinking about you lately (lately)\n""}, {""start"": 160.69, ""end"": 163.87, ""text"": ""That's a massive understatement, baby\n""}, {""start"": 164.16, ""end"": 168.16, ""text"": ""'Cause I'm thinking about you all day and all night\n""}, {""start"": 168.65, ""end"": 170.4, ""text"": ""Oh, but is it right?\n""}]"
