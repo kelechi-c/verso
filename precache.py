@@ -105,7 +105,7 @@ def main(
         offset = 0
         for i, cid in enumerate(chunk_ids):
             n = lengths[i].item()
-            feats = features[offset : offset + n].cpu()
+            feats = features[offset : offset + n].cpu().to(torch.bfloat16)
             save_path = output_dir / f"{cid}.safetensors"
             save_file({"features": feats}, save_path)
             meta_rows.append({
