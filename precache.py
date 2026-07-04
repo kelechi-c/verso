@@ -13,6 +13,7 @@ from torch.utils.data import DataLoader, Dataset
 from tqdm import tqdm
 
 from model import encode_audio, load_model
+from separation import load_separator as _load_separator, separate_vocals as _separate_vocals
 
 
 class ChunkDataset(Dataset):
@@ -66,6 +67,7 @@ def collate_chunks(batch):
 @click.option("--num-workers", default=4, show_default=True)
 @click.option("--device", default="cuda", show_default=True)
 @click.option("--dtype", default="bfloat16", type=click.Choice(["float16", "bfloat16", "float32"]), show_default=True)
+@click.option("--separate-vocals/--no-separate-vocals", default=True, show_default=True, help="isolate vocals with htdemucs before encoding")
 @click.option("--limit", default=None, type=int, help="limit number of chunks for testing")
 def main(
     model_name: str,
@@ -75,6 +77,7 @@ def main(
     num_workers: int,
     device: str,
     dtype: str,
+    separate_vocals: bool,
     limit: int | None,
 ):
     """pre-cache audio encoder outputs for training efficiency."""
@@ -85,6 +88,8 @@ def main(
     dt = {"float16": torch.float16, "bfloat16": torch.bfloat16, "float32": torch.float32}[dtype]
     model, processor = load_model(model_name, device=device, dtype=dt)
     model.eval()
+
+    separator = _load_separator(device=device, dtype=dt) if separate_vocals else None
 
     meta_path = data_dir / "chunks.parquet"
     if not meta_path.exists():
@@ -100,6 +105,8 @@ def main(
         wavs = [item["wav"] for item in batch]
         chunk_ids = [item["chunk_id"] for item in batch]
 
+        if separator is not None:
+            wavs = [_separate_vocals(separator, w, device=device) for w in wavs]
         features, lengths = encode_audio(model, processor, wavs, device)
 
         offset = 0
