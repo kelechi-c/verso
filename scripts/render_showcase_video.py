@@ -35,8 +35,8 @@ ACCENT = (52, 211, 153)  # calm emerald dot for Verso
 CLIPS = [
     ("bad_guy.mp3", 0.0, 30.0),
     ("ma_meilleure_ennemie.mp3", 30.0, 30.0),
-    ("99_luftballons.mp3", 30.0, 30.0),
     ("despecha.mp3", 0.0, 30.0),
+    ("get_lucky.mp3", 30.0, 30.0),
     ("time_hans_zimmer.mp3", 60.0, 25.0),
 ]
 
@@ -110,6 +110,8 @@ def render_comparison_card(
     win_label: str,
     base_text: str,
     verso_text: str,
+    base_lang: str,
+    verso_lang: str,
     is_instrumental: bool,
     out_path: pl.Path,
 ) -> None:
@@ -155,13 +157,20 @@ def render_comparison_card(
     _draw_rounded_rect(draw, (left_x1, card_top, left_x2, card_bottom), 24, CARD_BG, BORDER, 1)
     _draw_rounded_rect(draw, (right_x1, card_top, right_x2, card_bottom), 24, CARD_BG_VERSO, BORDER_VERSO, 1)
 
-    # Card labels + divider
+    # Card labels + detected lang + divider
     pad_x = 44
+    f_det = _font(FONT_REG, 19)
     draw.text((left_x1 + pad_x, card_top + 34), "Qwen3-ASR-1.7B (0-shot)", font=f_card_lbl, fill=TEXT_SEC)
+    if base_lang:
+        bl = f"lang: {base_lang}"
+        draw.text((left_x2 - pad_x - draw.textlength(bl, font=f_det), card_top + 38), bl, font=f_det, fill=TEXT_MUTED)
     draw.line((left_x1 + pad_x, card_top + 82, left_x2 - pad_x, card_top + 82), fill=BORDER, width=1)
 
     draw.ellipse((right_x1 + pad_x, card_top + 43, right_x1 + pad_x + 12, card_top + 55), fill=ACCENT)
     draw.text((right_x1 + pad_x + 24, card_top + 34), "Verso", font=f_card_lbl, fill=TEXT_PRI)
+    if verso_lang:
+        vl = f"lang: {verso_lang}"
+        draw.text((right_x2 - pad_x - draw.textlength(vl, font=f_det), card_top + 38), vl, font=f_det, fill=ACCENT)
     draw.line((right_x1 + pad_x, card_top + 82, right_x2 - pad_x, card_top + 82), fill=BORDER_VERSO, width=1)
 
     text_max_w = card_w - 2 * pad_x
@@ -258,6 +267,8 @@ def build_video(data_path: pl.Path, out_mp4: pl.Path) -> None:
                 win_label=_format_window_label(actual_start, actual_dur),
                 base_text=win.get("base_text", ""),
                 verso_text=win.get("verso_text", ""),
+                base_lang=win.get("base_lang", ""),
+                verso_lang=win.get("verso_lang", ""),
                 is_instrumental=(track["lang"] == "INST"),
                 out_path=png,
             )
