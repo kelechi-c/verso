@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "demucs>=4.0.1",
     "torch>=2.12.1",
     "torchcodec>=0.14.0",
     "transformers>=5.13.0",
@@ -17,6 +18,8 @@ dependencies = [
     "tqdm>=4.64",
     "soundfile>=0.12",
     "librosa>=0.10",
+    "jiwer>=3.0",
+    "alt-eval>=1.2.0",
     "torchaudio>=2.11",
     "python-dotenv>=1.0",
     "wandb>=0.16",

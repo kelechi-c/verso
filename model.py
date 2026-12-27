@@ -1,17 +1,14 @@
 from __future__ import annotations
 
-from typing import Literal
-
 import torch
 from torch import nn
 from torch.nn import functional as F
+import numpy as np
 from transformers import AutoProcessor, Qwen3ASRForConditionalGeneration
-
-SystemPrompt = Literal["default", "lyrics"]
 
 
 def load_model(
-    model_name: str = "Qwen/Qwen3-ASR-1.7B",
+    model_name: str = "Qwen/Qwen3-ASR-0.6B-hf",
     device: str = "cuda",
     freeze_audio_encoder: bool = True,
     dtype: torch.dtype = torch.bfloat16,
@@ -26,99 +23,82 @@ def load_model(
     return model.to(device), processor
 
 
+def to_device(inputs: dict, device: str, dtype: torch.dtype | None = None) -> dict:
+    """move all tensor-ish processor outputs to device (masks may arrive as ndarrays)."""
+    out = {}
+    for k, v in inputs.items():
+        if torch.is_tensor(v):
+            v = v.to(device)
+        elif isinstance(v, np.ndarray):
+            v = torch.as_tensor(v).to(device)
+        if torch.is_tensor(v) and dtype is not None and v.is_floating_point():
+            v = v.to(dtype)
+        out[k] = v
+    return out
+
+
 @torch.no_grad()
 def encode_audio(
     model,
     processor,
-    wav: torch.Tensor | list[torch.Tensor],
+    wav: np.ndarray | list[np.ndarray],
     device: str = "cuda",
 ) -> tuple[torch.Tensor, torch.LongTensor]:
-    """run audio through feature extractor + audio encoder.
+    """run audio through the official request builder + frozen audio encoder.
 
-    returns (audio_features, audio_feature_lengths) where:
-      - audio_features: [total_N, output_dim]  (flattened batch)
-      - audio_feature_lengths: [batch]  (N per sample)
+    apply_transcription_request pads each clip to the frame multiple the encoder needs
+    and already expands one <|audio_pad|> per encoder frame, so counting those tokens
+    gives the exact per-sample feature length for any clip duration.
+
+    returns (audio_features [total_N, dim] flattened over the batch, lengths [batch]).
     """
-    if isinstance(wav, list):
-        text = [""] * len(wav)
-    else:
-        text = ""
-    inputs = processor(text=text, audio=wav, sampling_rate=16000, return_tensors="pt")
-    inputs = {k: v.to(device) for k, v in inputs.items() if hasattr(v, "to")}
-    output = model.get_audio_features(
+    wavs = wav if isinstance(wav, list) else [wav]
+    inputs = processor.apply_transcription_request(audio=wavs, sampling_rate=16000).to(device)
+    features = model.get_audio_features(
         input_features=inputs["input_features"].to(model.dtype),
         input_features_mask=inputs["input_features_mask"],
-    )
-    features = output.pooler_output
-    n_window = model.config.audio_config.n_window
-    lengths = inputs["input_features_mask"].sum(-1)
-    lengths = torch.tensor(
-        [_get_feat_extract_output_lengths(l.item(), n_window=n_window) for l in lengths],
-        device=device,
-    )
+    ).pooler_output
+    pad_id = processor.tokenizer.convert_tokens_to_ids("<|audio_pad|>")
+    lengths = (inputs["input_ids"] == pad_id).sum(-1)
+    assert features.shape[0] == int(lengths.sum()), "encoder frames != audio placeholder tokens"
     return features, lengths
 
 
-def _get_feat_extract_output_lengths(input_length: int, n_window: int = 50) -> int:
-    chunk_len = n_window * 2
-    num_chunks = input_length // chunk_len
-    leave = input_length % chunk_len
-    post_cnn = (((chunk_len - 1) // 2 + 1 - 1) // 2 + 1 - 1) // 2 + 1
-    if leave == 0:
-        return num_chunks * post_cnn
-    feat = (((leave - 1) // 2 + 1 - 1) // 2 + 1 - 1) // 2 + 1
-    return num_chunks * post_cnn + feat
-
-
-SYSTEM_PROMPTS: dict[SystemPrompt, str] = {
-    "default": "You are a helpful assistant.",
-    "lyrics": "Transcribe the sung lyrics from the audio. Preserve line breaks and section structure exactly as they appear.",
+LANGUAGES: dict[str, str] = {
+    "en": "English", "fr": "French", "es": "Spanish", "it": "Italian", "de": "German", "ru": "Russian",
 }
 
 
-def build_training_text(lyrics: str, num_features: int, processor, system_prompt: SystemPrompt = "default") -> str:
-    """build chat-formatted text with expanded audio placeholder tokens."""
-    audio_str = "<|audio_start|>" + ("<|audio_pad|>" * num_features) + "<|audio_end|>"
-    messages = [
-        {"role": "system", "content": SYSTEM_PROMPTS[system_prompt]},
-        {"role": "user", "content": audio_str},
-        {"role": "assistant", "content": lyrics},
+def tokenize_training_batch(items: list[dict], processor) -> dict:
+    """two-pass tokenization (prompt vs full) with prompt/pad positions masked to -100.
+
+    the prompt is exactly what processor.apply_transcription_request builds (empty system
+    turn, one <|audio_pad|> per cached encoder frame) and the supervised answer is the
+    model's native `language {Name}<asr_text>{lyrics}<|im_end|>`, so finetuning keeps the
+    pretrained output format and inference can use the official request/decode path.
+    truncation is off; we assert <|im_end|> survived for every row.
+    """
+    im_end = processor.tokenizer.convert_tokens_to_ids("<|im_end|>")
+    prompt_texts = [
+        "<|im_start|>system\n<|im_end|>\n<|im_start|>user\n<|audio_start|>"
+        + "<|audio_pad|>" * int(item["num_features"])
+        + "<|audio_end|><|im_end|>\n<|im_start|>assistant\n"
+        for item in items
     ]
-    return processor.apply_chat_template(messages, tokenize=False)
-
-
-def tokenize_training_batch(
-    items: list[dict],
-    processor,
-    max_length: int = 2048,
-    system_prompt: SystemPrompt = "default",
-) -> dict:
-    """build messages with expanded audio, tokenize via two-pass, create labels."""
-    sys = SYSTEM_PROMPTS[system_prompt]
-    full_texts, prompt_texts = [], []
-    for item in items:
-        audio_str = "<|audio_start|>" + ("<|audio_pad|>" * int(item["num_features"])) + "<|audio_end|>"
-        full = f"<|im_start|>system\n{sys}<|im_end|>\n<|im_start|>user\n{audio_str}<|im_end|>\n<|im_start|>assistant\n{item['lyrics']}<|im_end|>"
-        prompt = f"<|im_start|>system\n{sys}<|im_end|>\n<|im_start|>user\n{audio_str}<|im_end|>\n<|im_start|>assistant\n"
-        full_texts.append(full)
-        prompt_texts.append(prompt)
-
-    full = processor.tokenizer(
-        full_texts, return_tensors="pt", padding=True, truncation=True, max_length=max_length,
-    )
-    prompt = processor.tokenizer(
-        prompt_texts, return_tensors="pt", padding=True, truncation=True, max_length=max_length,
-    )
+    full_texts = [
+        f"{prompt}language {'None' if not str(item['lyrics']).strip() else LANGUAGES[item['language']]}<asr_text>{str(item['lyrics']).strip()}<|im_end|>"
+        for prompt, item in zip(prompt_texts, items)
+    ]
+    full = processor.tokenizer(full_texts, return_tensors="pt", padding=True, padding_side="right")
+    prompt = processor.tokenizer(prompt_texts, return_tensors="pt", padding=True, padding_side="right")
 
     labels = full["input_ids"].clone()
     for i in range(len(items)):
         labels[i, : prompt["attention_mask"][i].sum()] = -100
+    labels[full["attention_mask"] == 0] = -100
 
-    return {
-        "input_ids": full["input_ids"],
-        "attention_mask": full["attention_mask"],
-        "labels": labels,
-    }
+    assert bool((full["input_ids"] == im_end).any(-1).all()), "target lost its <|im_end|>"
+    return {"input_ids": full["input_ids"], "attention_mask": full["attention_mask"], "labels": labels}
 
 
 def inject_cached_features(
@@ -156,12 +136,19 @@ def weighted_newline_loss(
     logits: torch.FloatTensor,
     labels: torch.LongTensor,
     newline_token_id: int = 198,
-    newline_weight: float = 3.0,
+    newline_weight: float = 1.0,
 ) -> torch.Tensor:
-    """cross-entropy with higher weight on newline tokens."""
-    loss = F.cross_entropy(logits.view(-1, logits.size(-1)), labels.view(-1), reduction="none")
-    weight = torch.where(labels.view(-1) == newline_token_id, newline_weight, 1.0)
-    return (loss * weight).mean()
+    """next-token cross-entropy over supervised positions, newline tokens upweighted.
+
+    logits at position t predict the token at t+1, so logits drop their last step and
+    labels their first. the mean is taken over supervised (non -100) targets only.
+    """
+    logits, labels = logits[:, :-1], labels[:, 1:]
+    flat = labels.reshape(-1)
+    loss = F.cross_entropy(logits.reshape(-1, logits.size(-1)), flat, reduction="none")
+    weight = torch.where(flat == newline_token_id, newline_weight, 1.0)
+    mask = flat != -100
+    return (loss * weight)[mask].sum() / mask.sum().clamp(min=1)
 
 
 def forward_with_cached(
@@ -171,7 +158,7 @@ def forward_with_cached(
     labels: torch.LongTensor,
     cached_audio_features: torch.FloatTensor,
     newline_token_id: int = 198,
-    newline_weight: float = 3.0,
+    newline_weight: float = 1.0,
     peft_mm_model=None,
 ) -> tuple[torch.FloatTensor, torch.Tensor]:
     """full forward pass with cached audio features and weighted loss.

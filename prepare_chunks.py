@@ -12,7 +12,7 @@ import pandas as pd
 from datasets import Audio, load_dataset
 
 
-# this script builds timestamp-guided audio/lyric chunks from jamendolyrics rows.
+# this script builds line-packed audio/lyric chunks from jamendolyrics rows (see pack_lines).
 # each pure helper returns new values; only the cli layer touches dataset/io state.
 
 
@@ -23,7 +23,6 @@ class Config(NamedTuple):
     limit: int
     sample_rate: int
     chunk_seconds: float
-    overlap_seconds: float
     audio_column: str
     audio_format: str
 
@@ -48,32 +47,32 @@ def as_lines(raw_lines: list[dict]) -> tuple[LyricLine, ...]:
     )
 
 
-def make_windows(end_time: float, chunk_seconds: float, overlap_seconds: float) -> tuple[Window, ...]:
-    """creates fixed-size windows with hop = chunk length - overlap."""
-    hop = chunk_seconds - overlap_seconds
-    count = max(1, int(np.ceil(max(end_time - chunk_seconds, 0.0) / hop)) + 1)
-    return tuple(Window(i, i * hop, i * hop + chunk_seconds) for i in range(count))
+def pack_lines(lines: tuple[LyricLine, ...], chunk_seconds: float) -> tuple[tuple[int, ...], ...]:
+    """greedily groups consecutive line indices into windows no longer than chunk_seconds.
 
-
-def lines_in_window(lines: tuple[LyricLine, ...], window: Window) -> tuple[LyricLine, ...]:
-    """selects lyric lines whose timestamps overlap a chunk window."""
-    return tuple(line for line in lines if line.start < window.end and line.end > window.start)
+    a window always starts and ends on a line boundary, so its audio and its lyrics cover
+    the same words; a line longer than chunk_seconds is skipped and breaks the run.
+    """
+    groups: list[list[int]] = []
+    for i, line in enumerate(lines):
+        if line.end - line.start > chunk_seconds:
+            groups.append([])
+        elif groups and groups[-1] and line.end - lines[groups[-1][0]].start <= chunk_seconds:
+            groups[-1].append(i)
+        else:
+            groups.append([i])
+    return tuple(tuple(g) for g in groups if g)
 
 
 def join_lyrics(lines: tuple[LyricLine, ...]) -> str:
-    """joins selected lyric lines while preserving the dataset's line breaks."""
-    return "".join(line.text for line in lines).strip()
+    """joins selected lyric lines with newlines so targets carry line-break structure."""
+    return "\n".join(line.text for line in lines).strip()
 
 
 def slug(text: str) -> str:
     """keeps filenames readable while avoiding path-unfriendly characters."""
     safe = "".join(char if char.isalnum() or char in "-_" else "_" for char in text)
     return "_".join(part for part in safe.split("_") if part)
-
-
-def audio_suffix(audio_format: str) -> str:
-    """maps the requested storage format to a file extension."""
-    return {"txt": "txt", "npy": "npy", "safetensors": "safetensors"}[audio_format]
 
 
 def decode_audio(path: Path, sample_rate: int) -> np.ndarray:
@@ -110,13 +109,11 @@ def audio_slice(audio: np.ndarray, window: Window, sample_rate: int) -> np.ndarr
 def chunk_rows(row: dict, row_index: int, audio: np.ndarray, config: Config) -> tuple[dict, ...]:
     """builds metadata rows for every timestamp-guided chunk in one song."""
     lines = as_lines(row["lines"])
-    end_time = max((line.end for line in lines), default=len(audio) / config.sample_rate)
     song = slug(row["name"])
     rows = []
-    for window in make_windows(end_time, config.chunk_seconds, config.overlap_seconds):
-        selected = lines_in_window(lines, window)
-        if not selected:
-            continue
+    for index, group in enumerate(pack_lines(lines, config.chunk_seconds)):
+        selected = tuple(lines[i] for i in group)
+        window = Window(index, selected[0].start, selected[-1].end)
         stem = f"{row_index:03d}_{song}_{window.index:03d}"
         rows.append(
             {
@@ -128,7 +125,7 @@ def chunk_rows(row: dict, row_index: int, audio: np.ndarray, config: Config) -> 
                 "language": row["language"],
                 "genre": row["genre"],
                 "license_type": row["license_type"],
-                "audio_path": f"audio/{stem}.{audio_suffix(config.audio_format)}",
+                "audio_path": f"audio/{stem}.safetensors",
                 "sample_rate": config.sample_rate,
                 "chunk_start": window.start,
                 "chunk_end": window.end,
@@ -148,13 +145,7 @@ def write_metadata(rows: tuple[dict, ...], output_dir: Path) -> None:
 
 
 def save_audio(path: Path, chunk: np.ndarray, audio_format: str) -> None:
-    """writes one chunk as text, npy, or safetensors."""
-    if audio_format == "txt":
-        np.savetxt(path, chunk, fmt="%.8g")
-        return
-    if audio_format == "npy":
-        np.save(path, chunk)
-        return
+    """writes one chunk as a safetensors float32 blob."""
     from safetensors.torch import save_file
     import torch
 
@@ -190,13 +181,12 @@ def prepare(config: Config) -> tuple[dict, ...]:
 @click.command()
 @click.option("--dataset", default="jamendolyrics/jam-alt", show_default=True)
 @click.option("--split", default="test", show_default=True)
-@click.option("--output-dir", default="hoot/data/chunks", type=click.Path(path_type=Path), show_default=True)
+@click.option("--output-dir", default="data/chunks", type=click.Path(path_type=Path), show_default=True)
 @click.option("--limit", default=10, show_default=True)
 @click.option("--sample-rate", default=16000, show_default=True)
 @click.option("--chunk-seconds", default=30.0, show_default=True)
-@click.option("--overlap-seconds", default=5.0, show_default=True)
 @click.option("--audio-column", default="audio", show_default=True)
-@click.option("--audio-format", default="txt", type=click.Choice(["txt", "npy", "safetensors"]), show_default=True)
+@click.option("--audio-format", default="safetensors", type=click.Choice(["safetensors"]), show_default=True)
 def main(
     dataset: str,
     split: str,
@@ -204,7 +194,6 @@ def main(
     limit: int,
     sample_rate: int,
     chunk_seconds: float,
-    overlap_seconds: float,
     audio_column: str,
     audio_format: str,
 ) -> None:
@@ -216,12 +205,9 @@ def main(
         limit,
         sample_rate,
         chunk_seconds,
-        overlap_seconds,
         audio_column,
         audio_format,
     )
-    if overlap_seconds >= chunk_seconds:
-        raise click.BadParameter("overlap-seconds must be smaller than chunk-seconds")
     rows = prepare(config)
     write_metadata(rows, output_dir)
     click.echo(f"wrote {len(rows)} chunks to {output_dir}")

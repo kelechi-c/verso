@@ -9,10 +9,12 @@ import torch
 import torchaudio
 from transformers import AutoProcessor, Qwen3ASRForConditionalGeneration
 
+from model import to_device
+
 
 @click.command()
 @click.argument("audio", type=click.Path(exists=True, path_type=Path))
-@click.option("--model-name", default="Qwen/Qwen3-ASR-0.6B", show_default=True)
+@click.option("--model-name", default="Qwen/Qwen3-ASR-0.6B-hf", show_default=True)
 @click.option("--device", default="cuda", show_default=True)
 @click.option("--max-new-tokens", default=512, show_default=True)
 def main(audio: Path, model_name: str, device: str, max_new_tokens: int):
@@ -37,9 +39,9 @@ def main(audio: Path, model_name: str, device: str, max_new_tokens: int):
     text = processor.apply_chat_template(messages, add_generation_prompt=True, tokenize=False)
 
     inputs = processor(text=text, audio=wav.numpy(), sampling_rate=16000, return_tensors="pt")
-    inputs = {k: v.to(device) for k, v in inputs.items() if hasattr(v, "to")}
-    if "input_features" in inputs:
-        inputs["input_features"] = inputs["input_features"].to(torch.bfloat16)
+    inputs = to_device(
+        processor(text=text, audio=wav.numpy(), sampling_rate=16000, return_tensors="pt"), device, torch.bfloat16
+    )
 
     with torch.no_grad():
         output = model.generate(**inputs, max_new_tokens=max_new_tokens, use_cache=False)
